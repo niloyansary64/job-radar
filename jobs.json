@@ -1,17 +1,37 @@
 {
- "updated": "30 Nov 2026, 11:16 UTC",
- "total": 27,
- "new_count": 2,
+ "updated": "01 Dec 2026, 18:52 UTC",
+ "total": 31,
+ "new_count": 7,
  "source_log": [
-  "Remotive: 15 fetched",
+  "Remotive: 16 fetched",
   "RemoteOK: 100 fetched",
   "Arbeitnow: 300 fetched",
   "Jobicy: 50 fetched",
   "Himalayas: 20 fetched",
-  "We Work Remotely: 271 fetched",
+  "We Work Remotely: 288 fetched",
   "ReliefWeb: unavailable (HTTPError)"
  ],
  "jobs": [
+  {
+   "title": "Inhouse Microsoft 365 Consultant (m/w/d)",
+   "company": "L\u00f6dige Industries GmbH",
+   "location": "Paderborn",
+   "url": "https://www.arbeitnow.com/jobs/companies/lodige-industries-gmbh/inhouse-microsoft-365-consultant-paderborn-85700",
+   "posted": "2026-12-01T14:31:14",
+   "employment": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "source": "Arbeitnow",
+   "id": "6aa818bcc4d2",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "microsoft 365",
+   "age_days": 0,
+   "posted_human": "01 Dec 2026",
+   "why": [
+    "global"
+   ],
+   "is_new": true
+  },
   {
    "title": "Partner Sales Manager - EMEA Central (Eastern Europe)",
    "company": "Snowflake",
@@ -25,7 +45,7 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "entra",
-   "age_days": 3,
+   "age_days": 5,
    "posted_human": "26 Nov 2026",
    "why": [
     "global",
@@ -46,7 +66,7 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "service desk",
-   "age_days": 23,
+   "age_days": 24,
    "posted_human": "07 Nov 2026",
    "why": [
     "worldwide"
@@ -72,7 +92,7 @@
     "anywhere",
     "global"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "NOC Engineer",
@@ -242,6 +262,27 @@
    "is_new": false
   },
   {
+   "title": "Solutions Engineering Manager, Central",
+   "company": "Glean",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/glean-solutions-engineering-manager-central",
+   "posted": "Mon, 30 Nov 2026 18:34:12 +0000",
+   "employment": "",
+   "source": "We Work Remotely",
+   "id": "617cd5349374",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "entra",
+   "age_days": null,
+   "posted_human": "Date not stated",
+   "why": [
+    "anywhere",
+    "global"
+   ],
+   "is_new": true
+  },
+  {
    "title": "Technical Support Engineer",
    "company": "ZoomInfo Technologies LLC",
    "location": "Anywhere in the World",
@@ -364,26 +405,6 @@
    "is_new": false
   },
   {
-   "title": "Customer Support Specialist, 30 hrs",
-   "company": "Driversnote",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/driversnote-customer-support-specialist-30-hrs",
-   "posted": "Thu, 19 Nov 2026 08:26:44 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "763791fc31d5",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "support specialist",
-   "age_days": null,
-   "posted_human": "Date not stated",
-   "why": [
-    "anywhere"
-   ],
-   "is_new": false
-  },
-  {
    "title": "Customer Support Engineer",
    "company": "Vercel",
    "location": "Anywhere in the World",
@@ -406,20 +427,92 @@
    "is_new": false
   },
   {
-   "title": "Senior Support Engineer",
-   "company": "GitLab",
-   "location": "South Korea",
-   "url": "https://jobicy.com/jobs/164914-senior-support-engineer-4",
-   "posted": "2026-11-30T04:43:28+00:00",
-   "employment": "Full-Time",
-   "source": "Jobicy",
-   "id": "3cbcb2203604",
+   "title": "Administrateur Microsoft 365 & Syst\u00e8mes (H/F)",
+   "company": "SAS ROTHELEC",
+   "location": "Eschbach",
+   "url": "https://www.arbeitnow.fr/jobs/companies/sas-rothelec/administrateur-microsoft-365-systemes-h-f-eschbach-447121",
+   "posted": "2026-12-01T09:00:51",
+   "employment": "professionnel / exp\u00e9riment\u00e9",
+   "source": "Arbeitnow",
+   "id": "faa2c1e85160",
    "verdict": "Location unclear",
    "rank": 3,
    "sponsors": false,
-   "matched_on": "support engineer",
+   "matched_on": "microsoft 365",
    "age_days": 0,
-   "posted_human": "30 Nov 2026",
+   "posted_human": "01 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "IT Supporter / First- und Second Level-Support (56387)",
+   "company": "IQ Plus AG",
+   "location": "Basel",
+   "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/it-supporter-first-und-second-level-support-56387-basel-88237",
+   "posted": "2026-12-01T12:30:49",
+   "employment": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "source": "Arbeitnow",
+   "id": "ffa1025cf019",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "it support",
+   "age_days": 0,
+   "posted_human": "01 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "IT Support Specialist",
+   "company": "Harmattan Ai",
+   "location": "Lausanne",
+   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/it-support-specialist-lausanne-381099",
+   "posted": "2026-12-01T09:40:14",
+   "employment": "Full Time",
+   "source": "Arbeitnow",
+   "id": "8da7f6dfea1c",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "it support",
+   "age_days": 0,
+   "posted_human": "01 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "Service Desk Mitarbeiter/in",
+   "company": "Talmatch GmbH",
+   "location": "Z\u00fcrich",
+   "url": "https://www.arbeitnow.ch/jobs/companies/talmatch-gmbh/service-desk-mitarbeiter-in-zurich-104246",
+   "posted": "2026-12-01T07:30:41",
+   "employment": "Befristeter arbeitsvertrag, berufserfahren",
+   "source": "Arbeitnow",
+   "id": "7d3754a80601",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "service desk",
+   "age_days": 0,
+   "posted_human": "01 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "Territory Sales Manager-Central Florida",
+   "company": "Uponor",
+   "location": "United States",
+   "url": "https://himalayas.app/companies/uponor/jobs/territory-sales-manager-central-florida?utm_source=api",
+   "posted": "2026-12-01T17:05:05",
+   "employment": "Full Time",
+   "source": "Himalayas",
+   "id": "6e378ad064e3",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "entra",
+   "age_days": 0,
+   "posted_human": "01 Dec 2026",
    "why": [],
    "is_new": true
   },
@@ -436,7 +529,7 @@
    "rank": 4,
    "sponsors": false,
    "matched_on": "support specialist",
-   "age_days": 3,
+   "age_days": 4,
    "posted_human": "27 Nov 2026",
    "why": [
     "global",
@@ -525,26 +618,6 @@
     "global",
     "usa only",
     "authorized to work in the united states"
-   ],
-   "is_new": false
-  },
-  {
-   "title": "Sr Technical Support Representative",
-   "company": "Axon",
-   "location": "Canada Only",
-   "url": "https://weworkremotely.com/remote-jobs/axon-sr-technical-support-representative",
-   "posted": "Sat, 31 Oct 2026 16:00:16 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "677af95050f3",
-   "verdict": "Likely restricted",
-   "rank": 4,
-   "sponsors": false,
-   "matched_on": "technical support",
-   "age_days": null,
-   "posted_human": "Date not stated",
-   "why": [
-    "canada only"
    ],
    "is_new": false
   },
