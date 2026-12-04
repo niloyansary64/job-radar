@@ -1,56 +1,75 @@
 {
- "updated": "03 Dec 2026, 00:04 UTC",
- "total": 39,
+ "updated": "04 Dec 2026, 02:57 UTC",
+ "total": 42,
  "new_count": 13,
  "source_log": [
-  "Remotive: 16 fetched",
+  "Remotive: 15 fetched",
   "RemoteOK: 100 fetched",
   "Arbeitnow: 300 fetched",
   "Jobicy: 50 fetched",
   "Himalayas: 20 fetched",
-  "We Work Remotely: 319 fetched",
+  "We Work Remotely: 336 fetched",
   "ReliefWeb: unavailable (HTTPError)"
  ],
  "jobs": [
   {
-   "title": "Dedicated Support Engineer - London",
-   "company": "Openai",
-   "location": "London, UK",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/openai/dedicated-support-engineer-london-211217",
-   "posted": "2026-12-02T21:40:19",
-   "employment": "Full Time",
+   "title": "IT Support Specialist (m/w/d)",
+   "company": "Netpoint GmbH",
+   "location": "Dillenburg",
+   "url": "https://www.arbeitnow.com/jobs/companies/netpoint-gmbh/it-support-specialist-dillenburg-28726",
+   "posted": "2026-12-03T22:17:33",
+   "employment": "Unbefristeter arbeitsvertrag, berufserfahren",
    "source": "Arbeitnow",
-   "id": "633dd8caa6db",
+   "id": "5508ea93df49",
    "verdict": "Open to anywhere",
    "rank": 1,
    "sponsors": false,
-   "matched_on": "support engineer",
+   "matched_on": "it support",
    "age_days": 0,
-   "posted_human": "02 Dec 2026",
+   "posted_human": "03 Dec 2026",
    "why": [
     "global"
    ],
    "is_new": true
   },
   {
-   "title": "Dutch speaking Support Specialist",
-   "company": "Lightspeedhq",
-   "location": "Remote in the Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/lightspeedhq/remote-dutch-speaking-support-specialist-275171",
-   "posted": "2026-12-02T21:40:18",
+   "title": "Global Head of Support Engineering (Paris)",
+   "company": "Dust",
+   "location": "Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/dust/global-head-of-support-engineering-paris-214825",
+   "posted": "2026-12-03T12:40:18",
    "employment": "Full Time",
    "source": "Arbeitnow",
-   "id": "b76ebb21f9d3",
+   "id": "56328c1fb8b7",
    "verdict": "Open to anywhere",
    "rank": 1,
    "sponsors": false,
-   "matched_on": "support specialist",
+   "matched_on": "support engineer",
    "age_days": 0,
-   "posted_human": "02 Dec 2026",
+   "posted_human": "03 Dec 2026",
    "why": [
     "global",
-    "apac",
-    "emea"
+    "apac"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "CAD Implementation / Application Support Engineer (Public Safety)",
+   "company": "Intetics 2",
+   "location": "Switzerland",
+   "url": "https://www.arbeitnow.ch/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-switzerland-17348",
+   "posted": "2026-12-03T03:20:10",
+   "employment": "",
+   "source": "Arbeitnow",
+   "id": "ab74115075c1",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "support engineer",
+   "age_days": 0,
+   "posted_human": "03 Dec 2026",
+   "why": [
+    "global"
    ],
    "is_new": true
   },
@@ -67,31 +86,10 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "support engineer",
-   "age_days": 1,
+   "age_days": 2,
    "posted_human": "01 Dec 2026",
    "why": [
     "worldwide",
-    "emea"
-   ],
-   "is_new": true
-  },
-  {
-   "title": "Partner Sales Manager - EMEA Central (Eastern Europe)",
-   "company": "Snowflake",
-   "location": "Europe",
-   "url": "https://remoteOK.com/remote-jobs/remote-partner-sales-manager-emea-central-eastern-europe-snowflake-1138198",
-   "posted": "2026-11-26T15:40:28+00:00",
-   "employment": "",
-   "source": "RemoteOK",
-   "id": "e9bc784390cd",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "entra",
-   "age_days": 6,
-   "posted_human": "26 Nov 2026",
-   "why": [
-    "global",
     "emea"
    ],
    "is_new": false
@@ -109,12 +107,33 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "service desk",
-   "age_days": 25,
+   "age_days": 27,
    "posted_human": "07 Nov 2026",
    "why": [
     "worldwide"
    ],
    "is_new": false
+  },
+  {
+   "title": "Enterprise Sales Engineer - NorthCentral",
+   "company": "Datadog",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-northcentral",
+   "posted": "Thu, 03 Dec 2026 06:04:45 +0000",
+   "employment": "",
+   "source": "We Work Remotely",
+   "id": "58571e37f589",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "entra",
+   "age_days": null,
+   "posted_human": "Date not stated",
+   "why": [
+    "anywhere",
+    "global"
+   ],
+   "is_new": true
   },
   {
    "title": "IT Support Specialist, Tier 2",
@@ -134,28 +153,6 @@
    "why": [
     "anywhere",
     "global"
-   ],
-   "is_new": false
-  },
-  {
-   "title": "NOC Engineer",
-   "company": "MetaMask",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/metamask-noc-engineer",
-   "posted": "Fri, 27 Nov 2026 18:31:11 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "7dc76bcb1076",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "noc",
-   "age_days": null,
-   "posted_human": "Date not stated",
-   "why": [
-    "anywhere",
-    "global",
-    "emea"
    ],
    "is_new": false
   },
@@ -264,6 +261,67 @@
    "is_new": false
   },
   {
+   "title": "Service Desk Analyst, I",
+   "company": "Netrix Global",
+   "location": "Asia Only",
+   "url": "https://weworkremotely.com/remote-jobs/netrix-global-service-desk-analyst-i",
+   "posted": "Thu, 03 Dec 2026 20:20:03 +0000",
+   "employment": "",
+   "source": "We Work Remotely",
+   "id": "91c1c03610d4",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "service desk",
+   "age_days": null,
+   "posted_human": "Date not stated",
+   "why": [
+    "global",
+    "asia"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "L1 Technical Support Engineer (Spanish-Speaking)",
+   "company": "Abnormal",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/abnormal-l1-technical-support-engineer-spanish-speaking",
+   "posted": "Thu, 03 Dec 2026 18:32:05 +0000",
+   "employment": "",
+   "source": "We Work Remotely",
+   "id": "d5306b67b520",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "technical support",
+   "age_days": null,
+   "posted_human": "Date not stated",
+   "why": [
+    "anywhere"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Manager, Support Engineering",
+   "company": "Tailscale",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-manager-support-engineering",
+   "posted": "Thu, 03 Dec 2026 06:03:33 +0000",
+   "employment": "",
+   "source": "We Work Remotely",
+   "id": "4ab8e2edb650",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "support engineer",
+   "age_days": null,
+   "posted_human": "Date not stated",
+   "why": [
+    "anywhere"
+   ],
+   "is_new": true
+  },
+  {
    "title": "Personalized Support Engineer 2",
    "company": "Twilio",
    "location": "Anywhere in the World",
@@ -283,7 +341,7 @@
     "anywhere",
     "global"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Personalized Support Engineer",
@@ -305,7 +363,7 @@
     "anywhere",
     "global"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Solutions Engineering Manager, Central",
@@ -443,12 +501,12 @@
    "rank": 2,
    "sponsors": false,
    "matched_on": "support engineer",
-   "age_days": 1,
+   "age_days": 2,
    "posted_human": "01 Dec 2026",
    "why": [
     "asia"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "L2 NOC Network Engineer",
@@ -463,101 +521,101 @@
    "rank": 2,
    "sponsors": false,
    "matched_on": "noc",
-   "age_days": 1,
+   "age_days": 2,
    "posted_human": "01 Dec 2026",
    "why": [
     "asia",
     "apac"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
-   "title": "Product Manager Endpoint Management (m/w/d)",
-   "company": "Aagon GmbH",
-   "location": "Soest",
-   "url": "https://www.arbeitnow.com/jobs/companies/aagon-gmbh/product-manager-endpoint-management-soest-331778",
-   "posted": "2026-12-02T16:01:03",
+   "title": "IT Administrator \u2013 Endpoint Management (m/w/d)",
+   "company": "Netpoint GmbH",
+   "location": "M\u00f6nchengladbach",
+   "url": "https://www.arbeitnow.com/jobs/companies/netpoint-gmbh/it-administrator-endpoint-management-monchengladbach-255080",
+   "posted": "2026-12-03T19:30:46",
    "employment": "Unbefristeter arbeitsvertrag, berufserfahren",
    "source": "Arbeitnow",
-   "id": "828b7ba91fb5",
+   "id": "a2bd22021165",
    "verdict": "Location unclear",
    "rank": 3,
    "sponsors": false,
-   "matched_on": "endpoint",
+   "matched_on": "it administrator",
    "age_days": 0,
-   "posted_human": "02 Dec 2026",
+   "posted_human": "03 Dec 2026",
    "why": [],
    "is_new": true
   },
   {
-   "title": "Technical Support Engineer",
-   "company": "Plaid",
-   "location": "London Office",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/plaid/technical-support-engineer-london-8601",
-   "posted": "2026-12-02T21:40:22",
-   "employment": "Full Time",
-   "source": "Arbeitnow",
-   "id": "575963521093",
-   "verdict": "Location unclear",
-   "rank": 3,
-   "sponsors": false,
-   "matched_on": "technical support",
-   "age_days": 0,
-   "posted_human": "02 Dec 2026",
-   "why": [],
-   "is_new": true
-  },
-  {
-   "title": "Technical support mit UX Design Background",
-   "company": "PrivaSphere AG",
-   "location": "Z\u00fcrich",
-   "url": "https://www.arbeitnow.ch/jobs/companies/privasphere-ag/technical-support-mit-ux-design-background-zurich-386236",
-   "posted": "2026-12-02T17:00:58",
-   "employment": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "source": "Arbeitnow",
-   "id": "59ead1936599",
-   "verdict": "Location unclear",
-   "rank": 3,
-   "sponsors": false,
-   "matched_on": "technical support",
-   "age_days": 0,
-   "posted_human": "02 Dec 2026",
-   "why": [],
-   "is_new": true
-  },
-  {
-   "title": "IT Support Specialist \u2013 Microsoft Environment",
-   "company": "Forvis Mazars",
-   "location": "Z\u00fcrich",
-   "url": "https://www.arbeitnow.ch/jobs/companies/forvis-mazars/it-support-specialist-microsoft-environment-zurich-219579",
-   "posted": "2026-12-02T14:31:13",
-   "employment": "Indefinite contract (unbefristeter arbeitsvertrag), professional / experienced",
-   "source": "Arbeitnow",
-   "id": "849c63c3a72c",
-   "verdict": "Location unclear",
-   "rank": 3,
-   "sponsors": false,
-   "matched_on": "it support",
-   "age_days": 0,
-   "posted_human": "02 Dec 2026",
-   "why": [],
-   "is_new": true
-  },
-  {
-   "title": "Remote Office Support Specialist",
-   "company": "Invicta Software",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/invicta-software/jobs/remote-office-support-specialist-8065364426?utm_source=api",
-   "posted": "2026-12-02T22:19:19",
-   "employment": "Full Time",
-   "source": "Himalayas",
-   "id": "e8ec533668cf",
+   "title": "Sales Support Specialist",
+   "company": "Belkins",
+   "location": "Europe, USA",
+   "url": "https://jobicy.com/jobs/166706-sales-support-specialist",
+   "posted": "2026-12-03T16:35:28+00:00",
+   "employment": "Full-Time",
+   "source": "Jobicy",
+   "id": "f10f5afd3f89",
    "verdict": "Location unclear",
    "rank": 3,
    "sponsors": false,
    "matched_on": "support specialist",
    "age_days": 0,
-   "posted_human": "02 Dec 2026",
+   "posted_human": "03 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "Senior Technical Support Engineer",
+   "company": "BriteCore",
+   "location": "Argentina",
+   "url": "https://jobicy.com/jobs/166695-senior-technical-support-engineer-3",
+   "posted": "2026-12-03T15:29:16+00:00",
+   "employment": "Contract",
+   "source": "Jobicy",
+   "id": "b83a6ee4f576",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "technical support",
+   "age_days": 0,
+   "posted_human": "03 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "Senior Systems Administrator II",
+   "company": "ActBlue",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/166673-senior-systems-administrator-ii",
+   "posted": "2026-12-03T14:39:47+00:00",
+   "employment": "Full-Time",
+   "source": "Jobicy",
+   "id": "6dc631260972",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "systems administrator",
+   "age_days": 0,
+   "posted_human": "03 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "Technical Support Specialist - Level II",
+   "company": "Vibrant Emotional Health",
+   "location": "United States",
+   "url": "https://himalayas.app/companies/vibrant-emotional-health/jobs/technical-support-specialist-level-ii?utm_source=api",
+   "posted": "2026-12-04T02:05:19",
+   "employment": "Full Time",
+   "source": "Himalayas",
+   "id": "4bd1eec0291f",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "technical support",
+   "age_days": 0,
+   "posted_human": "04 Dec 2026",
    "why": [],
    "is_new": true
   },
@@ -574,9 +632,47 @@
    "rank": 3,
    "sponsors": false,
    "matched_on": "support analyst",
-   "age_days": 1,
+   "age_days": 2,
    "posted_human": "02 Dec 2026",
    "why": [],
+   "is_new": false
+  },
+  {
+   "title": "Technical Support Specialist",
+   "company": "Manara",
+   "location": "Africa Only",
+   "url": "https://weworkremotely.com/remote-jobs/manara-technical-support-specialist",
+   "posted": "Thu, 03 Dec 2026 20:40:44 +0000",
+   "employment": "",
+   "source": "We Work Remotely",
+   "id": "578b619469b2",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "technical support",
+   "age_days": null,
+   "posted_human": "Date not stated",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "Technical Support Engineer",
+   "company": "Nooks",
+   "location": "US Only",
+   "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-nooks-1138432",
+   "posted": "2026-12-02T00:40:30+00:00",
+   "employment": "",
+   "source": "RemoteOK",
+   "id": "6508969abcf4",
+   "verdict": "Likely restricted",
+   "rank": 4,
+   "sponsors": false,
+   "matched_on": "technical support",
+   "age_days": 2,
+   "posted_human": "02 Dec 2026",
+   "why": [
+    "us only"
+   ],
    "is_new": true
   },
   {
@@ -592,30 +688,9 @@
    "rank": 4,
    "sponsors": false,
    "matched_on": "support specialist",
-   "age_days": 1,
+   "age_days": 2,
    "posted_human": "01 Dec 2026",
    "why": [
-    "us only"
-   ],
-   "is_new": true
-  },
-  {
-   "title": "Bilingual Spanish Customer Support Specialist",
-   "company": "Experian",
-   "location": "US Only",
-   "url": "https://remoteOK.com/remote-jobs/remote-bilingual-spanish-customer-support-specialist-experian-1138217",
-   "posted": "2026-11-27T04:40:41+00:00",
-   "employment": "",
-   "source": "RemoteOK",
-   "id": "df6e430fe820",
-   "verdict": "Likely restricted",
-   "rank": 4,
-   "sponsors": false,
-   "matched_on": "support specialist",
-   "age_days": 5,
-   "posted_human": "27 Nov 2026",
-   "why": [
-    "global",
     "us only"
    ],
    "is_new": false
@@ -639,7 +714,7 @@
     "apac",
     "usa only"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Sr. Retail Support Specialist",
@@ -659,7 +734,7 @@
    "why": [
     "usa only"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "DMC-ODS System Support Specialist",
@@ -679,7 +754,7 @@
    "why": [
     "usa only"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Technical Project Manager \u2013 Technical Support, Eastern Time Zone (USA Remote)",
@@ -701,7 +776,7 @@
     "india",
     "usa only"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Retail Support Specialist",
@@ -784,27 +859,6 @@
     "global",
     "usa only",
     "authorized to work in the united states"
-   ],
-   "is_new": false
-  },
-  {
-   "title": "Live Technical Support Representative \u2014 Full-Time \u2014 $45,000 - $55,000/year + Benefits (Sat-Sun required) (Location: Remote, U.S.-based)",
-   "company": "Porkbun",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/porkbun-live-technical-support-representative-full-time-45-000-55-000-year-benefits-sat-sun-required",
-   "posted": "Fri, 04 Sep 2026 22:58:37 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "4a2cbadbb30d",
-   "verdict": "Likely restricted",
-   "rank": 4,
-   "sponsors": false,
-   "matched_on": "technical support",
-   "age_days": null,
-   "posted_human": "Date not stated",
-   "why": [
-    "anywhere",
-    "must be based in"
    ],
    "is_new": false
   }
