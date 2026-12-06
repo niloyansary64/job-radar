@@ -1,17 +1,98 @@
 {
- "updated": "05 Dec 2026, 10:22 UTC",
- "total": 34,
- "new_count": 8,
+ "updated": "06 Dec 2026, 10:03 UTC",
+ "total": 36,
+ "new_count": 7,
  "source_log": [
-  "Remotive: 15 fetched",
+  "Remotive: 14 fetched",
   "RemoteOK: 99 fetched",
   "Arbeitnow: 300 fetched",
   "Jobicy: 50 fetched",
   "Himalayas: 20 fetched",
-  "We Work Remotely: 356 fetched",
+  "We Work Remotely: 364 fetched",
   "ReliefWeb: unavailable (HTTPError)"
  ],
  "jobs": [
+  {
+   "title": "Senior/Staff Application Support Specialist (m/f/d) - Berlin",
+   "company": "Solactive AG",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/solactive-ag/senior-staff-application-support-specialist-berlin-135852",
+   "posted": "2026-12-06T04:31:02",
+   "employment": "Permanent employment (unbefristeter arbeitsvertrag), entry",
+   "source": "Arbeitnow",
+   "id": "266cfbfae509",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "support specialist",
+   "age_days": 0,
+   "posted_human": "06 Dec 2026",
+   "why": [
+    "global"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Mobile Device Management / Unified Endpoint Management - Ops Engineer (f/m/d)",
+   "company": "Decathlontechnology",
+   "location": "Lille - Btwin Village, Nord; Paris, Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/mobile-device-management-unified-endpoint-management-ops-engineer-lille-btwin-village-nord-paris-paris-79738",
+   "posted": "2026-12-05T18:55:32",
+   "employment": "",
+   "source": "Arbeitnow",
+   "id": "d799beb120e8",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "endpoint",
+   "age_days": 0,
+   "posted_human": "05 Dec 2026",
+   "why": [
+    "global"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Senior Partner Manager - Channels (Central EMEA)",
+   "company": "Datadog",
+   "location": "Amsterdam",
+   "url": "https://www.arbeitnow.nl/jobs/companies/datadog/senior-partner-manager-channels-central-emea-amsterdam-15473",
+   "posted": "2026-12-05T18:55:27",
+   "employment": "",
+   "source": "Arbeitnow",
+   "id": "ed1cea287e72",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "entra",
+   "age_days": 0,
+   "posted_human": "05 Dec 2026",
+   "why": [
+    "global",
+    "emea"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "BD Director, Payments (Mexico & Central America)",
+   "company": "Polygon Labs",
+   "location": "LATAM",
+   "url": "https://jobicy.com/jobs/167672-bd-director-payments-mexico-central-america",
+   "posted": "2026-12-06T04:25:31+00:00",
+   "employment": "Full-Time",
+   "source": "Jobicy",
+   "id": "065f7b7cd0d6",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "entra",
+   "age_days": 0,
+   "posted_human": "06 Dec 2026",
+   "why": [
+    "global"
+   ],
+   "is_new": true
+  },
   {
    "title": "Tier III Service Desk Engineer",
    "company": "Unio Digital",
@@ -25,7 +106,7 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "service desk",
-   "age_days": 28,
+   "age_days": 29,
    "posted_human": "07 Nov 2026",
    "why": [
     "worldwide"
@@ -198,7 +279,7 @@
     "anywhere",
     "global"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Senior Technical Support Engineer",
@@ -220,7 +301,7 @@
     "anywhere",
     "apac"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Service Desk Analyst, I",
@@ -407,18 +488,18 @@
    "is_new": false
   },
   {
-   "title": "CENTRALE LYON - Doctorat : \u00ab stabilit\u00e9 dans les conditions d'Interaction Rotor-Stator (IRS)\u00bb",
-   "company": "CENTRALE LYON",
-   "location": "Ecully, Auvergne-Rh\u00f4ne-Alpes, France",
-   "url": "https://www.arbeitnow.fr/jobs/companies/centrale-lyon/centrale-lyon-doctorat-stabilite-dans-les-conditions-dinteraction-rotor-stator-irs-ecully-380115",
-   "posted": "2026-12-05T03:31:43",
-   "employment": "Entry, fulltime fixed term",
+   "title": "Support Engineer - Last Mile Delivery (f/m/d)",
+   "company": "Decathlontechnology",
+   "location": "Lille, Upline, Nord",
+   "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/support-engineer-last-mile-delivery-lille-upline-nord-139490",
+   "posted": "2026-12-05T18:55:32",
+   "employment": "",
    "source": "Arbeitnow",
-   "id": "8d8deb864d9e",
+   "id": "648ced796977",
    "verdict": "May include your region",
    "rank": 2,
    "sponsors": false,
-   "matched_on": "entra",
+   "matched_on": "support engineer",
    "age_days": 0,
    "posted_human": "05 Dec 2026",
    "why": [
@@ -427,76 +508,38 @@
    "is_new": true
   },
   {
-   "title": "Cloud Systems Administrator",
-   "company": "Peraton",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/peraton/jobs/cloud-systems-administrator?utm_source=api",
-   "posted": "2026-12-05T08:55:42",
-   "employment": "Full Time",
-   "source": "Himalayas",
-   "id": "8131b16434be",
-   "verdict": "May include your region",
-   "rank": 2,
-   "sponsors": false,
-   "matched_on": "systems administrator",
-   "age_days": 0,
-   "posted_human": "05 Dec 2026",
-   "why": [
-    "apac"
-   ],
-   "is_new": true
-  },
-  {
-   "title": "IT Support Specialist 2nd Level (m/w/d)",
-   "company": "MY Humancapital GmbH",
-   "location": "Munich",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/it-support-specialist-2nd-level-munich-408071",
-   "posted": "2026-12-05T05:31:09",
-   "employment": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "source": "Arbeitnow",
-   "id": "992ba070c53a",
-   "verdict": "Location unclear",
-   "rank": 3,
-   "sponsors": false,
-   "matched_on": "it support",
-   "age_days": 0,
-   "posted_human": "05 Dec 2026",
-   "why": [],
-   "is_new": true
-  },
-  {
-   "title": "Technical Support Engineer, L2",
-   "company": "Lemonway",
-   "location": "Poste \u00e0 distance",
-   "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/remote-technical-support-engineer-l2-paris-343391",
-   "posted": "2026-12-05T00:31:37",
-   "employment": "Mid, fulltime permanent",
-   "source": "Arbeitnow",
-   "id": "83de46a85646",
-   "verdict": "Location unclear",
-   "rank": 3,
-   "sponsors": false,
-   "matched_on": "technical support",
-   "age_days": 0,
-   "posted_human": "05 Dec 2026",
-   "why": [],
-   "is_new": true
-  },
-  {
-   "title": "Project Support Specialist II (LATAM)",
-   "company": "Precision Medicine Group",
-   "location": "LATAM",
-   "url": "https://jobicy.com/jobs/158963-project-support-specialist-ii-latam",
-   "posted": "2026-12-05T03:09:01+00:00",
+   "title": "IT Operations Specialist",
+   "company": "Nex",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/167682-it-operations-specialist",
+   "posted": "2026-12-06T05:34:17+00:00",
    "employment": "Full-Time",
    "source": "Jobicy",
-   "id": "a1f625677fb6",
+   "id": "d7bfdccd2bb4",
    "verdict": "Location unclear",
    "rank": 3,
    "sponsors": false,
-   "matched_on": "support specialist",
+   "matched_on": "it operations",
    "age_days": 0,
-   "posted_human": "05 Dec 2026",
+   "posted_human": "06 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "Sr. Customer Support Engineer",
+   "company": "Celona Inc",
+   "location": "United States",
+   "url": "https://himalayas.app/companies/celona-inc/jobs/sr-customer-support-engineer?utm_source=api",
+   "posted": "2026-12-06T08:02:10",
+   "employment": "Full Time",
+   "source": "Himalayas",
+   "id": "fbff6e49ce05",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "support engineer",
+   "age_days": 0,
+   "posted_human": "06 Dec 2026",
    "why": [],
    "is_new": true
   },
@@ -513,10 +556,10 @@
    "rank": 3,
    "sponsors": false,
    "matched_on": "entra",
-   "age_days": 1,
+   "age_days": 2,
    "posted_human": "04 Dec 2026",
    "why": [],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Technical Support Specialist",
