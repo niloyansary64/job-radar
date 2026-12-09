@@ -1,17 +1,58 @@
 {
- "updated": "08 Dec 2026, 12:56 UTC",
- "total": 29,
- "new_count": 2,
+ "updated": "09 Dec 2026, 14:28 UTC",
+ "total": 35,
+ "new_count": 7,
  "source_log": [
-  "Remotive: 15 fetched",
+  "Remotive: 13 fetched",
   "RemoteOK: 100 fetched",
   "Arbeitnow: 300 fetched",
   "Jobicy: 50 fetched",
   "Himalayas: 20 fetched",
-  "We Work Remotely: 396 fetched",
+  "We Work Remotely: 406 fetched",
   "ReliefWeb: unavailable (HTTPError)"
  ],
  "jobs": [
+  {
+   "title": "IT Operations Manager",
+   "company": "Joko",
+   "location": "Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/joko/remote-it-operations-manager-428626",
+   "posted": "2026-12-09T12:40:12",
+   "employment": "Full Time",
+   "source": "Arbeitnow",
+   "id": "9864326b5b42",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "it operations",
+   "age_days": 0,
+   "posted_human": "09 Dec 2026",
+   "why": [
+    "global"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Technical Support Expert 2",
+   "company": "Twilio",
+   "location": "Latin America",
+   "url": "https://remoteOK.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732",
+   "posted": "2026-12-08T00:00:10+00:00",
+   "employment": "",
+   "source": "RemoteOK",
+   "id": "19d227a91e8b",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "technical support",
+   "age_days": 1,
+   "posted_human": "08 Dec 2026",
+   "why": [
+    "worldwide",
+    "global"
+   ],
+   "is_new": true
+  },
   {
    "title": "Tier III Service Desk Engineer",
    "company": "Unio Digital",
@@ -25,12 +66,12 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "service desk",
-   "age_days": 1,
+   "age_days": 2,
    "posted_human": "07 Dec 2026",
    "why": [
     "worldwide"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
@@ -176,6 +217,49 @@
     "anywhere"
    ],
    "is_new": false
+  },
+  {
+   "title": "Technical Support Engineer, Canada",
+   "company": "Customer.io",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/customer-io-technical-support-engineer-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "posted": "Wed, 09 Dec 2026 06:01:06 +0000",
+   "employment": "",
+   "source": "We Work Remotely",
+   "id": "b38b161f9dd5",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "technical support",
+   "age_days": null,
+   "posted_human": "Date not stated",
+   "why": [
+    "anywhere",
+    "global",
+    "apac"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Senior Developer Support Engineer, Object Storage",
+   "company": "Dropbox",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-developer-support-engineer-object-storage-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "posted": "Tue, 08 Dec 2026 18:34:10 +0000",
+   "employment": "",
+   "source": "We Work Remotely",
+   "id": "cbdf757797d0",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "support engineer",
+   "age_days": null,
+   "posted_human": "Date not stated",
+   "why": [
+    "anywhere",
+    "global"
+   ],
+   "is_new": true
   },
   {
    "title": "IT Support Specialist",
@@ -386,18 +470,54 @@
    "is_new": false
   },
   {
-   "title": "Application Support Engineer",
-   "company": "ubique systems",
-   "location": "Niort",
-   "url": "https://www.arbeitnow.fr/jobs/companies/ubique-systems/application-support-engineer-niort-309457",
-   "posted": "2026-12-08T10:00:49",
-   "employment": "Self-employed/freelance (auto-entrepreneur/ind\u00e9pendant), freelance, professional / experienced",
+   "title": "Senior IT Systems Engineer (m/w/d) \u2013 Microsoft 365, Endpoint Security & Automation",
+   "company": "Raya Diagnostics GmbH",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/raya-diagnostics-gmbh/senior-it-systems-engineer-microsoft-365-endpoint-security-automation-berlin-264361",
+   "posted": "2026-12-09T10:31:30",
+   "employment": "Unbefristeter arbeitsvertrag, berufserfahren",
    "source": "Arbeitnow",
-   "id": "e05a23c92eb4",
+   "id": "0a04c2828446",
    "verdict": "Location unclear",
    "rank": 3,
    "sponsors": false,
-   "matched_on": "support engineer",
+   "matched_on": "microsoft 365",
+   "age_days": 0,
+   "posted_human": "09 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "Product Manager M365 (Freelancer)",
+   "company": "Xebiadach",
+   "location": "",
+   "url": "https://www.arbeitnow.ch/jobs/companies/xebiadach/product-manager-m365-freelancer-222891",
+   "posted": "2026-12-08T21:55:20",
+   "employment": "",
+   "source": "Arbeitnow",
+   "id": "8a48a73971e9",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "m365",
+   "age_days": 0,
+   "posted_human": "08 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "Business Support Specialist - Dutch speaking",
+   "company": "Mollie",
+   "location": "Maastricht",
+   "url": "https://www.arbeitnow.nl/jobs/companies/mollie/business-support-specialist-dutch-speaking-maastricht-276878",
+   "posted": "2026-12-08T15:40:23",
+   "employment": "Full Time",
+   "source": "Arbeitnow",
+   "id": "77d2784ce50f",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "support specialist",
    "age_days": 0,
    "posted_human": "08 Dec 2026",
    "why": [],
@@ -439,7 +559,7 @@
    "why": [
     "canada only"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Microsoft Business Applications Support Engineer",
