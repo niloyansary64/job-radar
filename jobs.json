@@ -1,32 +1,92 @@
 {
- "updated": "09 Dec 2026, 14:28 UTC",
- "total": 35,
- "new_count": 7,
+ "updated": "10 Dec 2026, 16:34 UTC",
+ "total": 40,
+ "new_count": 8,
  "source_log": [
-  "Remotive: 13 fetched",
+  "Remotive: 14 fetched",
   "RemoteOK: 100 fetched",
   "Arbeitnow: 300 fetched",
   "Jobicy: 50 fetched",
   "Himalayas: 20 fetched",
-  "We Work Remotely: 406 fetched",
+  "We Work Remotely: 402 fetched",
   "ReliefWeb: unavailable (HTTPError)"
  ],
  "jobs": [
   {
-   "title": "IT Operations Manager",
-   "company": "Joko",
-   "location": "Remote",
-   "url": "https://www.arbeitnow.com/jobs/companies/joko/remote-it-operations-manager-428626",
-   "posted": "2026-12-09T12:40:12",
+   "title": "Technical Support Engineer",
+   "company": "Cribl",
+   "location": "United Kingdom",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cribl/technical-support-engineer-london-17808",
+   "posted": "2026-12-10T12:40:19",
    "employment": "Full Time",
    "source": "Arbeitnow",
-   "id": "9864326b5b42",
+   "id": "949eeb0b0d1b",
    "verdict": "Open to anywhere",
    "rank": 1,
    "sponsors": false,
-   "matched_on": "it operations",
+   "matched_on": "technical support",
    "age_days": 0,
-   "posted_human": "09 Dec 2026",
+   "posted_human": "10 Dec 2026",
+   "why": [
+    "global"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Staff Technical Support Engineer",
+   "company": "Cribl",
+   "location": "United Kingdom",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cribl/staff-technical-support-engineer-london-297103",
+   "posted": "2026-12-10T12:40:19",
+   "employment": "Full Time",
+   "source": "Arbeitnow",
+   "id": "64e63d965424",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "technical support",
+   "age_days": 0,
+   "posted_human": "10 Dec 2026",
+   "why": [
+    "global"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Senior Technical Support Engineer",
+   "company": "Trend Micro",
+   "location": "United States",
+   "url": "https://himalayas.app/companies/trend-micro/jobs/senior-technical-support-engineer?utm_source=api",
+   "posted": "2026-12-10T14:55:53",
+   "employment": "Full Time",
+   "source": "Himalayas",
+   "id": "dfb65bb1e197",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "technical support",
+   "age_days": 0,
+   "posted_human": "10 Dec 2026",
+   "why": [
+    "global"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Cloud Solution Architect for Microsoft 365 Health",
+   "company": "Concentrix",
+   "location": "Egypt",
+   "url": "https://himalayas.app/companies/concentrix/jobs/cloud-solution-architect-for-microsoft-365-health?utm_source=api",
+   "posted": "2026-12-10T14:54:05",
+   "employment": "Full Time",
+   "source": "Himalayas",
+   "id": "2bdad53fe0f9",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "microsoft 365",
+   "age_days": 0,
+   "posted_human": "10 Dec 2026",
    "why": [
     "global"
    ],
@@ -45,13 +105,13 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "technical support",
-   "age_days": 1,
+   "age_days": 2,
    "posted_human": "08 Dec 2026",
    "why": [
     "worldwide",
     "global"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Tier III Service Desk Engineer",
@@ -66,10 +126,30 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "service desk",
-   "age_days": 2,
+   "age_days": 3,
    "posted_human": "07 Dec 2026",
    "why": [
     "worldwide"
+   ],
+   "is_new": false
+  },
+  {
+   "title": "MSP Mac Help Desk Guru (work from home)",
+   "company": "Ignition, Inc.",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "posted": "Tue, 27 Oct 2026 03:42:29 +0000",
+   "employment": "",
+   "source": "We Work Remotely",
+   "id": "8e48b7ed135f",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "help desk",
+   "age_days": null,
+   "posted_human": "Date not stated",
+   "why": [
+    "anywhere"
    ],
    "is_new": false
   },
@@ -199,24 +279,46 @@
    "is_new": false
   },
   {
-   "title": "MSP Mac Help Desk Guru (work from home)",
-   "company": "Ignition, Inc.",
+   "title": "Technical Support Specialist II (12 month FTC)",
+   "company": "Smartsheet",
    "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "posted": "Tue, 27 Oct 2026 03:42:29 +0000",
+   "url": "https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "posted": "Wed, 09 Dec 2026 18:34:35 +0000",
    "employment": "",
    "source": "We Work Remotely",
-   "id": "8e48b7ed135f",
+   "id": "2341cd7781d1",
    "verdict": "Open to anywhere",
    "rank": 1,
    "sponsors": false,
-   "matched_on": "help desk",
+   "matched_on": "technical support",
    "age_days": null,
    "posted_human": "Date not stated",
    "why": [
-    "anywhere"
+    "anywhere",
+    "india"
    ],
-   "is_new": false
+   "is_new": true
+  },
+  {
+   "title": "Technical Support Engineer",
+   "company": "BeyondTrust",
+   "location": "Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "posted": "Wed, 09 Dec 2026 18:32:18 +0000",
+   "employment": "",
+   "source": "We Work Remotely",
+   "id": "aafc27f7daea",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "technical support",
+   "age_days": null,
+   "posted_human": "Date not stated",
+   "why": [
+    "anywhere",
+    "global"
+   ],
+   "is_new": true
   },
   {
    "title": "Technical Support Engineer, Canada",
@@ -238,7 +340,7 @@
     "global",
     "apac"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Senior Developer Support Engineer, Object Storage",
@@ -259,7 +361,7 @@
     "anywhere",
     "global"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "IT Support Specialist",
@@ -470,56 +572,38 @@
    "is_new": false
   },
   {
-   "title": "Senior IT Systems Engineer (m/w/d) \u2013 Microsoft 365, Endpoint Security & Automation",
-   "company": "Raya Diagnostics GmbH",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/raya-diagnostics-gmbh/senior-it-systems-engineer-microsoft-365-endpoint-security-automation-berlin-264361",
-   "posted": "2026-12-09T10:31:30",
-   "employment": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "source": "Arbeitnow",
-   "id": "0a04c2828446",
-   "verdict": "Location unclear",
-   "rank": 3,
-   "sponsors": false,
-   "matched_on": "microsoft 365",
-   "age_days": 0,
-   "posted_human": "09 Dec 2026",
-   "why": [],
-   "is_new": true
-  },
-  {
-   "title": "Product Manager M365 (Freelancer)",
-   "company": "Xebiadach",
-   "location": "",
-   "url": "https://www.arbeitnow.ch/jobs/companies/xebiadach/product-manager-m365-freelancer-222891",
-   "posted": "2026-12-08T21:55:20",
-   "employment": "",
-   "source": "Arbeitnow",
-   "id": "8a48a73971e9",
-   "verdict": "Location unclear",
-   "rank": 3,
-   "sponsors": false,
-   "matched_on": "m365",
-   "age_days": 0,
-   "posted_human": "08 Dec 2026",
-   "why": [],
-   "is_new": true
-  },
-  {
-   "title": "Business Support Specialist - Dutch speaking",
-   "company": "Mollie",
-   "location": "Maastricht",
-   "url": "https://www.arbeitnow.nl/jobs/companies/mollie/business-support-specialist-dutch-speaking-maastricht-276878",
-   "posted": "2026-12-08T15:40:23",
+   "title": "Network Customer Support Engineer",
+   "company": "Point One Navigation",
+   "location": "Zurich",
+   "url": "https://www.arbeitnow.ch/jobs/companies/point-one-navigation/network-customer-support-engineer-zurich-472997",
+   "posted": "2026-12-10T09:40:22",
    "employment": "Full Time",
    "source": "Arbeitnow",
-   "id": "77d2784ce50f",
+   "id": "0cb5f355b4bf",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "support engineer",
+   "age_days": 0,
+   "posted_human": "10 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "Tech Support Specialist",
+   "company": "Palmetto Clean Technology",
+   "location": "Philippines",
+   "url": "https://jobicy.com/jobs/168369-tech-support-specialist",
+   "posted": "2026-12-10T12:49:15+00:00",
+   "employment": "Full-Time",
+   "source": "Jobicy",
+   "id": "3789262d5a18",
    "verdict": "Location unclear",
    "rank": 3,
    "sponsors": false,
    "matched_on": "support specialist",
    "age_days": 0,
-   "posted_human": "08 Dec 2026",
+   "posted_human": "10 Dec 2026",
    "why": [],
    "is_new": true
   },
@@ -560,6 +644,26 @@
     "canada only"
    ],
    "is_new": false
+  },
+  {
+   "title": "Driver Support Specialist",
+   "company": "Spotter",
+   "location": "USA Only",
+   "url": "https://weworkremotely.com/remote-jobs/spotter-driver-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "posted": "Thu, 10 Dec 2026 00:20:17 +0000",
+   "employment": "",
+   "source": "We Work Remotely",
+   "id": "669edc25a05a",
+   "verdict": "Likely restricted",
+   "rank": 4,
+   "sponsors": false,
+   "matched_on": "support specialist",
+   "age_days": null,
+   "posted_human": "Date not stated",
+   "why": [
+    "usa only"
+   ],
+   "is_new": true
   },
   {
    "title": "Microsoft Business Applications Support Engineer",
