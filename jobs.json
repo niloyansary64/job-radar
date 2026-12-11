@@ -1,92 +1,32 @@
 {
- "updated": "10 Dec 2026, 16:34 UTC",
- "total": 40,
- "new_count": 8,
+ "updated": "11 Dec 2026, 17:49 UTC",
+ "total": 39,
+ "new_count": 5,
  "source_log": [
-  "Remotive: 14 fetched",
+  "Remotive: 13 fetched",
   "RemoteOK: 100 fetched",
   "Arbeitnow: 300 fetched",
   "Jobicy: 50 fetched",
   "Himalayas: 20 fetched",
-  "We Work Remotely: 402 fetched",
+  "We Work Remotely: 403 fetched",
   "ReliefWeb: unavailable (HTTPError)"
  ],
  "jobs": [
   {
-   "title": "Technical Support Engineer",
-   "company": "Cribl",
-   "location": "United Kingdom",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cribl/technical-support-engineer-london-17808",
-   "posted": "2026-12-10T12:40:19",
-   "employment": "Full Time",
+   "title": "Customer Support Specialist - CDI",
+   "company": "Joivy",
+   "location": "Lyon, Auvergne-Rh\u00f4ne-Alpes, France",
+   "url": "https://www.arbeitnow.fr/jobs/companies/joivy/customer-support-specialist-cdi-lyon-370186",
+   "posted": "2026-12-11T12:51:32",
+   "employment": "Mid, fulltime permanent",
    "source": "Arbeitnow",
-   "id": "949eeb0b0d1b",
+   "id": "57b9da709614",
    "verdict": "Open to anywhere",
    "rank": 1,
    "sponsors": false,
-   "matched_on": "technical support",
+   "matched_on": "support specialist",
    "age_days": 0,
-   "posted_human": "10 Dec 2026",
-   "why": [
-    "global"
-   ],
-   "is_new": true
-  },
-  {
-   "title": "Staff Technical Support Engineer",
-   "company": "Cribl",
-   "location": "United Kingdom",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cribl/staff-technical-support-engineer-london-297103",
-   "posted": "2026-12-10T12:40:19",
-   "employment": "Full Time",
-   "source": "Arbeitnow",
-   "id": "64e63d965424",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "technical support",
-   "age_days": 0,
-   "posted_human": "10 Dec 2026",
-   "why": [
-    "global"
-   ],
-   "is_new": true
-  },
-  {
-   "title": "Senior Technical Support Engineer",
-   "company": "Trend Micro",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/trend-micro/jobs/senior-technical-support-engineer?utm_source=api",
-   "posted": "2026-12-10T14:55:53",
-   "employment": "Full Time",
-   "source": "Himalayas",
-   "id": "dfb65bb1e197",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "technical support",
-   "age_days": 0,
-   "posted_human": "10 Dec 2026",
-   "why": [
-    "global"
-   ],
-   "is_new": true
-  },
-  {
-   "title": "Cloud Solution Architect for Microsoft 365 Health",
-   "company": "Concentrix",
-   "location": "Egypt",
-   "url": "https://himalayas.app/companies/concentrix/jobs/cloud-solution-architect-for-microsoft-365-health?utm_source=api",
-   "posted": "2026-12-10T14:54:05",
-   "employment": "Full Time",
-   "source": "Himalayas",
-   "id": "2bdad53fe0f9",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "microsoft 365",
-   "age_days": 0,
-   "posted_human": "10 Dec 2026",
+   "posted_human": "11 Dec 2026",
    "why": [
     "global"
    ],
@@ -105,7 +45,7 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "technical support",
-   "age_days": 2,
+   "age_days": 3,
    "posted_human": "08 Dec 2026",
    "why": [
     "worldwide",
@@ -126,7 +66,7 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "service desk",
-   "age_days": 3,
+   "age_days": 4,
    "posted_human": "07 Dec 2026",
    "why": [
     "worldwide"
@@ -297,7 +237,7 @@
     "anywhere",
     "india"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Technical Support Engineer",
@@ -318,7 +258,7 @@
     "anywhere",
     "global"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Technical Support Engineer, Canada",
@@ -572,37 +512,75 @@
    "is_new": false
   },
   {
-   "title": "Network Customer Support Engineer",
-   "company": "Point One Navigation",
-   "location": "Zurich",
-   "url": "https://www.arbeitnow.ch/jobs/companies/point-one-navigation/network-customer-support-engineer-zurich-472997",
-   "posted": "2026-12-10T09:40:22",
-   "employment": "Full Time",
+   "title": "Customer Success Manager, Elai Contractor (Central/Eastern Europe)",
+   "company": "Panopto",
+   "location": "EMEA",
+   "url": "https://jobicy.com/jobs/168518-customer-success-manager-elai-contractor-central-eastern-europe",
+   "posted": "2026-12-11T13:36:24+00:00",
+   "employment": "Contract",
+   "source": "Jobicy",
+   "id": "d7694c90609b",
+   "verdict": "May include your region",
+   "rank": 2,
+   "sponsors": false,
+   "matched_on": "entra",
+   "age_days": 0,
+   "posted_human": "11 Dec 2026",
+   "why": [
+    "emea"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "IT Support & Infrastructure Engineer",
+   "company": "Emplyfy",
+   "location": "Addlestone, Richmond upon Thames, United Kingdom",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/it-support-infrastructure-engineer-addlestone-240533",
+   "posted": "2026-12-11T12:51:35",
+   "employment": "Experienced, fulltime permanent",
    "source": "Arbeitnow",
-   "id": "0cb5f355b4bf",
+   "id": "0d5078d06143",
    "verdict": "Location unclear",
    "rank": 3,
    "sponsors": false,
-   "matched_on": "support engineer",
+   "matched_on": "it support",
    "age_days": 0,
-   "posted_human": "10 Dec 2026",
+   "posted_human": "11 Dec 2026",
    "why": [],
    "is_new": true
   },
   {
-   "title": "Tech Support Specialist",
-   "company": "Palmetto Clean Technology",
-   "location": "Philippines",
-   "url": "https://jobicy.com/jobs/168369-tech-support-specialist",
-   "posted": "2026-12-10T12:49:15+00:00",
+   "title": "Technical Support Engineer",
+   "company": "NETGEAR",
+   "location": "Canada",
+   "url": "https://jobicy.com/jobs/168516-technical-support-engineer-12",
+   "posted": "2026-12-11T13:21:13+00:00",
    "employment": "Full-Time",
    "source": "Jobicy",
-   "id": "3789262d5a18",
+   "id": "d2b2deeb348d",
    "verdict": "Location unclear",
    "rank": 3,
    "sponsors": false,
-   "matched_on": "support specialist",
+   "matched_on": "technical support",
    "age_days": 0,
+   "posted_human": "11 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "Technical Support Engineer Contract",
+   "company": "CertifyOS",
+   "location": "Bengaluru",
+   "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
+   "posted": "2026-12-10T00:00:25+00:00",
+   "employment": "",
+   "source": "RemoteOK",
+   "id": "45c9cb2bfd0f",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "technical support",
+   "age_days": 1,
    "posted_human": "10 Dec 2026",
    "why": [],
    "is_new": true
@@ -663,7 +641,7 @@
    "why": [
     "usa only"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Microsoft Business Applications Support Engineer",
