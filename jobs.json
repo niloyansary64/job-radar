@@ -1,37 +1,17 @@
 {
- "updated": "11 Dec 2026, 17:49 UTC",
+ "updated": "12 Dec 2026, 16:41 UTC",
  "total": 39,
- "new_count": 5,
+ "new_count": 3,
  "source_log": [
-  "Remotive: 13 fetched",
+  "Remotive: 12 fetched",
   "RemoteOK: 100 fetched",
   "Arbeitnow: 300 fetched",
   "Jobicy: 50 fetched",
   "Himalayas: 20 fetched",
-  "We Work Remotely: 403 fetched",
+  "We Work Remotely: 408 fetched",
   "ReliefWeb: unavailable (HTTPError)"
  ],
  "jobs": [
-  {
-   "title": "Customer Support Specialist - CDI",
-   "company": "Joivy",
-   "location": "Lyon, Auvergne-Rh\u00f4ne-Alpes, France",
-   "url": "https://www.arbeitnow.fr/jobs/companies/joivy/customer-support-specialist-cdi-lyon-370186",
-   "posted": "2026-12-11T12:51:32",
-   "employment": "Mid, fulltime permanent",
-   "source": "Arbeitnow",
-   "id": "57b9da709614",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "support specialist",
-   "age_days": 0,
-   "posted_human": "11 Dec 2026",
-   "why": [
-    "global"
-   ],
-   "is_new": true
-  },
   {
    "title": "Technical Support Expert 2",
    "company": "Twilio",
@@ -45,7 +25,7 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "technical support",
-   "age_days": 3,
+   "age_days": 4,
    "posted_human": "08 Dec 2026",
    "why": [
     "worldwide",
@@ -66,7 +46,7 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "service desk",
-   "age_days": 4,
+   "age_days": 5,
    "posted_human": "07 Dec 2026",
    "why": [
     "worldwide"
@@ -512,58 +492,56 @@
    "is_new": false
   },
   {
-   "title": "Customer Success Manager, Elai Contractor (Central/Eastern Europe)",
-   "company": "Panopto",
-   "location": "EMEA",
-   "url": "https://jobicy.com/jobs/168518-customer-success-manager-elai-contractor-central-eastern-europe",
-   "posted": "2026-12-11T13:36:24+00:00",
-   "employment": "Contract",
-   "source": "Jobicy",
-   "id": "d7694c90609b",
-   "verdict": "May include your region",
-   "rank": 2,
-   "sponsors": false,
-   "matched_on": "entra",
-   "age_days": 0,
-   "posted_human": "11 Dec 2026",
-   "why": [
-    "emea"
-   ],
-   "is_new": true
-  },
-  {
-   "title": "IT Support & Infrastructure Engineer",
-   "company": "Emplyfy",
-   "location": "Addlestone, Richmond upon Thames, United Kingdom",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/it-support-infrastructure-engineer-addlestone-240533",
-   "posted": "2026-12-11T12:51:35",
-   "employment": "Experienced, fulltime permanent",
+   "title": "Computer Vision Intern - Monocular Depth Estimation",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/computer-vision-intern-monocular-depth-estimation-paris-307164",
+   "posted": "2026-12-12T09:40:27",
+   "employment": "Full Time",
    "source": "Arbeitnow",
-   "id": "0d5078d06143",
+   "id": "51c949e6182b",
    "verdict": "Location unclear",
    "rank": 3,
    "sponsors": false,
-   "matched_on": "it support",
+   "matched_on": "noc",
    "age_days": 0,
-   "posted_human": "11 Dec 2026",
+   "posted_human": "12 Dec 2026",
    "why": [],
    "is_new": true
   },
   {
-   "title": "Technical Support Engineer",
-   "company": "NETGEAR",
-   "location": "Canada",
-   "url": "https://jobicy.com/jobs/168516-technical-support-engineer-12",
-   "posted": "2026-12-11T13:21:13+00:00",
-   "employment": "Full-Time",
-   "source": "Jobicy",
-   "id": "d2b2deeb348d",
+   "title": "Technical Systems Support Engineer (technisch systeemondersteuningsingenieur)",
+   "company": "The Investigo Group",
+   "location": "Utrecht, Netherlands",
+   "url": "https://www.arbeitnow.nl/jobs/companies/the-investigo-group/technical-systems-support-engineer-technisch-systeemondersteuningsingenieur-utrecht-475838",
+   "posted": "2026-12-12T13:20:07",
+   "employment": "Full time",
+   "source": "Arbeitnow",
+   "id": "c2227061109f",
    "verdict": "Location unclear",
    "rank": 3,
    "sponsors": false,
-   "matched_on": "technical support",
+   "matched_on": "support engineer",
    "age_days": 0,
-   "posted_human": "11 Dec 2026",
+   "posted_human": "12 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "Architect Microsoft 365",
+   "company": "Autoriteit Financiele Markten",
+   "location": "Amsterdam, Noord-Holland, Nederland",
+   "url": "https://www.arbeitnow.nl/jobs/companies/autoriteit-financiele-markten/architect-microsoft-365-amsterdam-322953",
+   "posted": "2026-12-12T06:31:56",
+   "employment": "Experienced, fulltime fixed term",
+   "source": "Arbeitnow",
+   "id": "aa4ed421eaca",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "microsoft 365",
+   "age_days": 0,
+   "posted_human": "12 Dec 2026",
    "why": [],
    "is_new": true
   },
@@ -580,10 +558,10 @@
    "rank": 3,
    "sponsors": false,
    "matched_on": "technical support",
-   "age_days": 1,
+   "age_days": 2,
    "posted_human": "10 Dec 2026",
    "why": [],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Technical Support Specialist",
@@ -622,6 +600,26 @@
     "canada only"
    ],
    "is_new": false
+  },
+  {
+   "title": "Help Desk Technician (Tier 3)",
+   "company": "Chenega Advanced Solutions and Intelligence Services, LLC",
+   "location": "USA Only",
+   "url": "https://weworkremotely.com/remote-jobs/chenega-advanced-solutions-and-intelligence-services-llc-help-desk-technician-tier-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "posted": "Sat, 12 Dec 2026 08:00:11 +0000",
+   "employment": "",
+   "source": "We Work Remotely",
+   "id": "603a1f45a844",
+   "verdict": "Likely restricted",
+   "rank": 4,
+   "sponsors": false,
+   "matched_on": "help desk",
+   "age_days": null,
+   "posted_human": "Date not stated",
+   "why": [
+    "usa only"
+   ],
+   "is_new": true
   },
   {
    "title": "Driver Support Specialist",
