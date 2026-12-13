@@ -1,6 +1,6 @@
 {
- "updated": "12 Dec 2026, 16:41 UTC",
- "total": 39,
+ "updated": "13 Dec 2026, 15:43 UTC",
+ "total": 40,
  "new_count": 3,
  "source_log": [
   "Remotive: 12 fetched",
@@ -8,30 +8,51 @@
   "Arbeitnow: 300 fetched",
   "Jobicy: 50 fetched",
   "Himalayas: 20 fetched",
-  "We Work Remotely: 408 fetched",
+  "We Work Remotely: 413 fetched",
   "ReliefWeb: unavailable (HTTPError)"
  ],
  "jobs": [
   {
-   "title": "Technical Support Expert 2",
+   "title": "Account Director, Central Banks & Regulators (EMEA)",
+   "company": "TRM Labs",
+   "location": "EMEA",
+   "url": "https://www.arbeitnow.com/jobs/companies/trm-labs/account-director-central-banks-regulators-emea-147289",
+   "posted": "2026-12-13T03:40:11",
+   "employment": "Full Time",
+   "source": "Arbeitnow",
+   "id": "12f3c600fd51",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "entra",
+   "age_days": 0,
+   "posted_human": "13 Dec 2026",
+   "why": [
+    "worldwide",
+    "emea"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Technical Support engineer 2",
    "company": "Twilio",
-   "location": "Latin America",
-   "url": "https://remoteOK.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732",
-   "posted": "2026-12-08T00:00:10+00:00",
-   "employment": "",
-   "source": "RemoteOK",
-   "id": "19d227a91e8b",
+   "location": "Japan",
+   "url": "https://jobicy.com/jobs/168831-technical-support-engineer-2-4",
+   "posted": "2026-12-13T12:10:18+00:00",
+   "employment": "Full-Time",
+   "source": "Jobicy",
+   "id": "62b5d187cbd3",
    "verdict": "Open to anywhere",
    "rank": 1,
    "sponsors": false,
    "matched_on": "technical support",
-   "age_days": 4,
-   "posted_human": "08 Dec 2026",
+   "age_days": 0,
+   "posted_human": "13 Dec 2026",
    "why": [
     "worldwide",
     "global"
    ],
-   "is_new": false
+   "is_new": true
   },
   {
    "title": "Tier III Service Desk Engineer",
@@ -46,7 +67,7 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "service desk",
-   "age_days": 5,
+   "age_days": 6,
    "posted_human": "07 Dec 2026",
    "why": [
     "worldwide"
@@ -492,18 +513,18 @@
    "is_new": false
   },
   {
-   "title": "Computer Vision Intern - Monocular Depth Estimation",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Paris",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/computer-vision-intern-monocular-depth-estimation-paris-307164",
-   "posted": "2026-12-12T09:40:27",
+   "title": "Technisch Support Engineer",
+   "company": "DeWarmte",
+   "location": "The Hague",
+   "url": "https://www.arbeitnow.nl/jobs/companies/dewarmte/technisch-support-engineer-the-hague-153196",
+   "posted": "2026-12-12T18:40:11",
    "employment": "Full Time",
    "source": "Arbeitnow",
-   "id": "51c949e6182b",
+   "id": "053f3c1c5953",
    "verdict": "Location unclear",
    "rank": 3,
    "sponsors": false,
-   "matched_on": "noc",
+   "matched_on": "support engineer",
    "age_days": 0,
    "posted_human": "12 Dec 2026",
    "why": [],
@@ -522,28 +543,10 @@
    "rank": 3,
    "sponsors": false,
    "matched_on": "support engineer",
-   "age_days": 0,
+   "age_days": 1,
    "posted_human": "12 Dec 2026",
    "why": [],
-   "is_new": true
-  },
-  {
-   "title": "Architect Microsoft 365",
-   "company": "Autoriteit Financiele Markten",
-   "location": "Amsterdam, Noord-Holland, Nederland",
-   "url": "https://www.arbeitnow.nl/jobs/companies/autoriteit-financiele-markten/architect-microsoft-365-amsterdam-322953",
-   "posted": "2026-12-12T06:31:56",
-   "employment": "Experienced, fulltime fixed term",
-   "source": "Arbeitnow",
-   "id": "aa4ed421eaca",
-   "verdict": "Location unclear",
-   "rank": 3,
-   "sponsors": false,
-   "matched_on": "microsoft 365",
-   "age_days": 0,
-   "posted_human": "12 Dec 2026",
-   "why": [],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Technical Support Engineer Contract",
@@ -558,7 +561,7 @@
    "rank": 3,
    "sponsors": false,
    "matched_on": "technical support",
-   "age_days": 2,
+   "age_days": 3,
    "posted_human": "10 Dec 2026",
    "why": [],
    "is_new": false
@@ -580,6 +583,27 @@
    "posted_human": "Date not stated",
    "why": [],
    "is_new": false
+  },
+  {
+   "title": "Member Support Specialist",
+   "company": "Lyra Health",
+   "location": "US Only",
+   "url": "https://remoteOK.com/remote-jobs/remote-member-support-specialist-lyra-health-1138886",
+   "posted": "2026-12-12T00:00:11+00:00",
+   "employment": "",
+   "source": "RemoteOK",
+   "id": "3a1c8a5284f7",
+   "verdict": "Likely restricted",
+   "rank": 4,
+   "sponsors": false,
+   "matched_on": "support specialist",
+   "age_days": 1,
+   "posted_human": "12 Dec 2026",
+   "why": [
+    "global",
+    "us only"
+   ],
+   "is_new": true
   },
   {
    "title": "IT Operations & Security Manager",
@@ -619,7 +643,7 @@
    "why": [
     "usa only"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Driver Support Specialist",
