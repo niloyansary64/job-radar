@@ -1,55 +1,53 @@
 {
- "updated": "13 Dec 2026, 15:43 UTC",
- "total": 40,
- "new_count": 3,
+ "updated": "14 Dec 2026, 17:00 UTC",
+ "total": 41,
+ "new_count": 6,
  "source_log": [
   "Remotive: 12 fetched",
   "RemoteOK: 100 fetched",
   "Arbeitnow: 300 fetched",
   "Jobicy: 50 fetched",
   "Himalayas: 20 fetched",
-  "We Work Remotely: 413 fetched",
+  "We Work Remotely: 399 fetched",
   "ReliefWeb: unavailable (HTTPError)"
  ],
  "jobs": [
   {
-   "title": "Account Director, Central Banks & Regulators (EMEA)",
-   "company": "TRM Labs",
-   "location": "EMEA",
-   "url": "https://www.arbeitnow.com/jobs/companies/trm-labs/account-director-central-banks-regulators-emea-147289",
-   "posted": "2026-12-13T03:40:11",
-   "employment": "Full Time",
+   "title": "Senior Systems Administrator (Linux)",
+   "company": "Bluestaquk",
+   "location": "Lincoln / Lincolnshire",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/bluestaquk/senior-systems-administrator-linux-lincoln-lincolnshire-241998",
+   "posted": "2026-12-14T15:55:29",
+   "employment": "",
    "source": "Arbeitnow",
-   "id": "12f3c600fd51",
+   "id": "b31f43fdb24f",
    "verdict": "Open to anywhere",
    "rank": 1,
    "sponsors": false,
-   "matched_on": "entra",
+   "matched_on": "systems administrator",
    "age_days": 0,
-   "posted_human": "13 Dec 2026",
+   "posted_human": "14 Dec 2026",
    "why": [
-    "worldwide",
-    "emea"
+    "global"
    ],
    "is_new": true
   },
   {
-   "title": "Technical Support engineer 2",
-   "company": "Twilio",
-   "location": "Japan",
-   "url": "https://jobicy.com/jobs/168831-technical-support-engineer-2-4",
-   "posted": "2026-12-13T12:10:18+00:00",
+   "title": "Techical Support Engineer",
+   "company": "Binance",
+   "location": "Singapore",
+   "url": "https://jobicy.com/jobs/169038-techical-support-engineer",
+   "posted": "2026-12-14T12:02:49+00:00",
    "employment": "Full-Time",
    "source": "Jobicy",
-   "id": "62b5d187cbd3",
+   "id": "e7cf32f77dff",
    "verdict": "Open to anywhere",
    "rank": 1,
    "sponsors": false,
-   "matched_on": "technical support",
+   "matched_on": "support engineer",
    "age_days": 0,
-   "posted_human": "13 Dec 2026",
+   "posted_human": "14 Dec 2026",
    "why": [
-    "worldwide",
     "global"
    ],
    "is_new": true
@@ -67,7 +65,7 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "service desk",
-   "age_days": 6,
+   "age_days": 7,
    "posted_human": "07 Dec 2026",
    "why": [
     "worldwide"
@@ -111,27 +109,6 @@
    "posted_human": "Date not stated",
    "why": [
     "anywhere"
-   ],
-   "is_new": false
-  },
-  {
-   "title": "IT Support Specialist, Tier 2",
-   "company": "Keeper Security",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/keeper-security-it-support-specialist-tier-2?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "posted": "Sun, 29 Nov 2026 18:32:14 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "23e3dc425a80",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "it support",
-   "age_days": null,
-   "posted_human": "Date not stated",
-   "why": [
-    "anywhere",
-    "global"
    ],
    "is_new": false
   },
@@ -370,26 +347,6 @@
    "is_new": false
   },
   {
-   "title": "L1 Technical Support Engineer (Spanish-Speaking)",
-   "company": "Abnormal",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/abnormal-l1-technical-support-engineer-spanish-speaking?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "posted": "Thu, 03 Dec 2026 18:32:05 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "d5306b67b520",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "technical support",
-   "age_days": null,
-   "posted_human": "Date not stated",
-   "why": [
-    "anywhere"
-   ],
-   "is_new": false
-  },
-  {
    "title": "Manager, Support Engineering",
    "company": "Tailscale",
    "location": "Anywhere in the World",
@@ -513,6 +470,78 @@
    "is_new": false
   },
   {
+   "title": "Junior IT Operations Specialist | 60 - 70 %",
+   "company": "F.Hunziker+ CO AG",
+   "location": "Dietikon",
+   "url": "https://www.arbeitnow.ch/jobs/companies/fhunziker-co-ag/junior-it-operations-specialist-60-70-dietikon-215283",
+   "posted": "2026-12-14T08:00:48",
+   "employment": "Unbefristeter arbeitsvertrag, berufseinstieg",
+   "source": "Arbeitnow",
+   "id": "884331c7f39e",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "it operations",
+   "age_days": 0,
+   "posted_human": "14 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "Werkstudent IT Operations",
+   "company": "F.Hunziker+ CO AG",
+   "location": "Dietikon",
+   "url": "https://www.arbeitnow.ch/jobs/companies/fhunziker-co-ag/werkstudent-it-operations-dietikon-437885",
+   "posted": "2026-12-14T08:00:48",
+   "employment": "Unbefristeter arbeitsvertrag, hilfst\u00e4tigkeit / student",
+   "source": "Arbeitnow",
+   "id": "9774656e2375",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "it operations",
+   "age_days": 0,
+   "posted_human": "14 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "Finance & Billing Support Specialist",
+   "company": "Samsara",
+   "location": "Mexico",
+   "url": "https://jobicy.com/jobs/169051-finance-billing-support-specialist",
+   "posted": "2026-12-14T12:12:31+00:00",
+   "employment": "Full-Time",
+   "source": "Jobicy",
+   "id": "e9749c09a7c2",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "support specialist",
+   "age_days": 0,
+   "posted_human": "14 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "Technicien Syst\u00e8mes & R\u00e9seaux \u2013 Support IT / Helpdesk (H/F) - Profil expatri\u00e9",
+   "company": "Kincy",
+   "location": "Madagascar",
+   "url": "https://himalayas.app/companies/kincy/jobs/technicien-systemes-reseaux-support-it-helpdesk-h-f-profil-expatrie?utm_source=api",
+   "posted": "2026-12-14T14:55:29",
+   "employment": "Contractor",
+   "source": "Himalayas",
+   "id": "32b4c29c221c",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "helpdesk",
+   "age_days": 0,
+   "posted_human": "14 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
    "title": "Technisch Support Engineer",
    "company": "DeWarmte",
    "location": "The Hague",
@@ -525,10 +554,10 @@
    "rank": 3,
    "sponsors": false,
    "matched_on": "support engineer",
-   "age_days": 0,
+   "age_days": 1,
    "posted_human": "12 Dec 2026",
    "why": [],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Technical Systems Support Engineer (technisch systeemondersteuningsingenieur)",
@@ -543,7 +572,7 @@
    "rank": 3,
    "sponsors": false,
    "matched_on": "support engineer",
-   "age_days": 1,
+   "age_days": 2,
    "posted_human": "12 Dec 2026",
    "why": [],
    "is_new": false
@@ -561,7 +590,7 @@
    "rank": 3,
    "sponsors": false,
    "matched_on": "technical support",
-   "age_days": 3,
+   "age_days": 4,
    "posted_human": "10 Dec 2026",
    "why": [],
    "is_new": false
@@ -583,27 +612,6 @@
    "posted_human": "Date not stated",
    "why": [],
    "is_new": false
-  },
-  {
-   "title": "Member Support Specialist",
-   "company": "Lyra Health",
-   "location": "US Only",
-   "url": "https://remoteOK.com/remote-jobs/remote-member-support-specialist-lyra-health-1138886",
-   "posted": "2026-12-12T00:00:11+00:00",
-   "employment": "",
-   "source": "RemoteOK",
-   "id": "3a1c8a5284f7",
-   "verdict": "Likely restricted",
-   "rank": 4,
-   "sponsors": false,
-   "matched_on": "support specialist",
-   "age_days": 1,
-   "posted_human": "12 Dec 2026",
-   "why": [
-    "global",
-    "us only"
-   ],
-   "is_new": true
   },
   {
    "title": "IT Operations & Security Manager",
