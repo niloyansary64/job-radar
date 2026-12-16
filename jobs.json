@@ -1,57 +1,17 @@
 {
- "updated": "15 Dec 2026, 21:22 UTC",
- "total": 37,
- "new_count": 5,
+ "updated": "16 Dec 2026, 13:17 UTC",
+ "total": 36,
+ "new_count": 3,
  "source_log": [
-  "Remotive: 11 fetched",
+  "Remotive: 12 fetched",
   "RemoteOK: 100 fetched",
   "Arbeitnow: 300 fetched",
   "Jobicy: 50 fetched",
   "Himalayas: 20 fetched",
-  "We Work Remotely: 389 fetched",
-  "ReliefWeb: unavailable (HTTPError)"
+  "We Work Remotely: 377 fetched",
+  "ReliefWeb: unavailable (JSONDecodeError)"
  ],
  "jobs": [
-  {
-   "title": "Technical Support Engineer",
-   "company": "Cribl",
-   "location": "Germany - Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/cribl/technical-support-engineer-berlin-179688",
-   "posted": "2026-12-15T12:40:16",
-   "employment": "Full Time",
-   "source": "Arbeitnow",
-   "id": "949eeb0b0d1b",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "technical support",
-   "age_days": 0,
-   "posted_human": "15 Dec 2026",
-   "why": [
-    "global"
-   ],
-   "is_new": true
-  },
-  {
-   "title": "Staff Technical Support Engineer",
-   "company": "Cribl",
-   "location": "Germany - Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/cribl/staff-technical-support-engineer-berlin-260323",
-   "posted": "2026-12-15T12:40:16",
-   "employment": "Full Time",
-   "source": "Arbeitnow",
-   "id": "64e63d965424",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "technical support",
-   "age_days": 0,
-   "posted_human": "15 Dec 2026",
-   "why": [
-    "global"
-   ],
-   "is_new": true
-  },
   {
    "title": "Tier III Service Desk Engineer",
    "company": "Unio Digital",
@@ -65,7 +25,7 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "service desk",
-   "age_days": 8,
+   "age_days": 9,
    "posted_human": "07 Dec 2026",
    "why": [
     "worldwide"
@@ -214,7 +174,7 @@
    "why": [
     "anywhere"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Technical Support Specialist II (12 month FTC)",
@@ -234,27 +194,6 @@
    "why": [
     "anywhere",
     "india"
-   ],
-   "is_new": false
-  },
-  {
-   "title": "Technical Support Engineer",
-   "company": "BeyondTrust",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "posted": "Wed, 09 Dec 2026 18:32:18 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "aafc27f7daea",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "technical support",
-   "age_days": null,
-   "posted_human": "Date not stated",
-   "why": [
-    "anywhere",
-    "global"
    ],
    "is_new": false
   },
@@ -470,38 +409,58 @@
    "is_new": false
   },
   {
-   "title": "Support Engineer - Supply and Material Planning (f/m/d)",
-   "company": "Decathlontechnology",
-   "location": "Lille, Upline, Nord",
-   "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/support-engineer-supply-and-material-planning-lille-upline-nord-4753",
-   "posted": "2026-12-15T18:55:32",
+   "title": "(Senior) IT Support Specialist (m/f/d)",
+   "company": "freenow",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/freenow/senior-it-support-specialist-london-445093",
+   "posted": "2026-12-16T06:55:20",
    "employment": "",
    "source": "Arbeitnow",
-   "id": "803b835b9697",
+   "id": "51d9e23a0835",
+   "verdict": "May include your region",
+   "rank": 2,
+   "sponsors": false,
+   "matched_on": "it support",
+   "age_days": 0,
+   "posted_human": "16 Dec 2026",
+   "why": [
+    "apac"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Senior Product Support Engineer",
+   "company": "Andurilindustries",
+   "location": "Sydney, Australia",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/senior-product-support-engineer-sydney-australia-206550",
+   "posted": "2026-12-16T06:55:23",
+   "employment": "",
+   "source": "Arbeitnow",
+   "id": "e7e56f673ea4",
    "verdict": "Location unclear",
    "rank": 3,
    "sponsors": false,
    "matched_on": "support engineer",
    "age_days": 0,
-   "posted_human": "15 Dec 2026",
+   "posted_human": "16 Dec 2026",
    "why": [],
    "is_new": true
   },
   {
-   "title": "Administrateur Syst\u00e8mes et Microsoft 365 (H/F)",
-   "company": "SAS ROTHELEC",
-   "location": "Eschbach",
-   "url": "https://www.arbeitnow.fr/jobs/companies/sas-rothelec/administrateur-systemes-et-microsoft-365-h-f-eschbach-167506",
-   "posted": "2026-12-15T17:30:55",
-   "employment": "professionnel / exp\u00e9riment\u00e9",
+   "title": "CENTRALE LYON - Post-doctorant en vision et apprentissage : D\u00e9tection automatique de d\u00e9fauts thermiques dans des prises de vues int\u00e9rieures de fa\u00e7ades pour l\u2019aide au diagnostic de qualit\u00e9 des b\u00e2timents",
+   "company": "CENTRALE LYON",
+   "location": "Ecully, Auvergne-Rh\u00f4ne-Alpes, France",
+   "url": "https://www.arbeitnow.fr/jobs/companies/centrale-lyon/centrale-lyon-post-doctorant-en-vision-et-apprentissage-detection-automatique-de-defauts-thermiques-dans-des-prises-de-vues-interieures-de-facades-52409",
+   "posted": "2026-12-16T09:31:19",
+   "employment": "Entry, fulltime fixed term",
    "source": "Arbeitnow",
-   "id": "928d3dc55508",
+   "id": "c6cff261dc6e",
    "verdict": "Location unclear",
    "rank": 3,
    "sponsors": false,
-   "matched_on": "microsoft 365",
+   "matched_on": "entra",
    "age_days": 0,
-   "posted_human": "15 Dec 2026",
+   "posted_human": "16 Dec 2026",
    "why": [],
    "is_new": true
   },
@@ -518,7 +477,7 @@
    "rank": 3,
    "sponsors": false,
    "matched_on": "technical support",
-   "age_days": 5,
+   "age_days": 6,
    "posted_human": "10 Dec 2026",
    "why": [],
    "is_new": false
@@ -540,6 +499,28 @@
    "posted_human": "Date not stated",
    "why": [],
    "is_new": false
+  },
+  {
+   "title": "Technical Support Manager - Clinical Research Sites",
+   "company": "Veeva Systems",
+   "location": "US Only",
+   "url": "https://remoteOK.com/remote-jobs/remote-technical-support-manager-clinical-research-sites-veeva-systems-1138960",
+   "posted": "2026-12-14T22:20:21+00:00",
+   "employment": "",
+   "source": "RemoteOK",
+   "id": "3ecf95e67116",
+   "verdict": "Likely restricted",
+   "rank": 4,
+   "sponsors": false,
+   "matched_on": "technical support",
+   "age_days": 1,
+   "posted_human": "14 Dec 2026",
+   "why": [
+    "anywhere",
+    "global",
+    "us only"
+   ],
+   "is_new": true
   },
   {
    "title": "IT Operations & Security Manager",
