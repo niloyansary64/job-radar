@@ -1,17 +1,38 @@
 {
- "updated": "16 Dec 2026, 13:17 UTC",
- "total": 36,
- "new_count": 3,
+ "updated": "17 Dec 2026, 08:11 UTC",
+ "total": 34,
+ "new_count": 5,
  "source_log": [
   "Remotive: 12 fetched",
   "RemoteOK: 100 fetched",
   "Arbeitnow: 300 fetched",
   "Jobicy: 50 fetched",
   "Himalayas: 20 fetched",
-  "We Work Remotely: 377 fetched",
-  "ReliefWeb: unavailable (JSONDecodeError)"
+  "We Work Remotely: 369 fetched",
+  "ReliefWeb: unavailable (HTTPError)"
  ],
  "jobs": [
+  {
+   "title": "IT Operations Engineer EMEA",
+   "company": "Applied",
+   "location": "Stuttgart",
+   "url": "https://www.arbeitnow.com/jobs/companies/applied/it-operations-engineer-emea-stuttgart-316178",
+   "posted": "2026-12-17T06:40:17",
+   "employment": "Full Time",
+   "source": "Arbeitnow",
+   "id": "42d3b21ed366",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "it operations",
+   "age_days": 0,
+   "posted_human": "17 Dec 2026",
+   "why": [
+    "global",
+    "emea"
+   ],
+   "is_new": true
+  },
   {
    "title": "Tier III Service Desk Engineer",
    "company": "Unio Digital",
@@ -25,7 +46,7 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "service desk",
-   "age_days": 9,
+   "age_days": 10,
    "posted_human": "07 Dec 2026",
    "why": [
     "worldwide"
@@ -133,26 +154,6 @@
    "why": [
     "anywhere",
     "asia"
-   ],
-   "is_new": false
-  },
-  {
-   "title": "Microsoft Endpoint / Intune Consultant",
-   "company": "DL Remote",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/dl-remote-microsoft-endpoint-intune-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "posted": "Mon, 16 Nov 2026 18:32:34 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "4587cc85464b",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "intune",
-   "age_days": null,
-   "posted_human": "Date not stated",
-   "why": [
-    "anywhere"
    ],
    "is_new": false
   },
@@ -347,26 +348,6 @@
    "is_new": false
   },
   {
-   "title": "Technical Support Specialist",
-   "company": "Elation Health",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/elation-health-technical-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "posted": "Mon, 23 Nov 2026 18:31:03 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "5a05ab5df402",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "technical support",
-   "age_days": null,
-   "posted_human": "Date not stated",
-   "why": [
-    "anywhere"
-   ],
-   "is_new": false
-  },
-  {
    "title": "Remote Customer Support Specialist",
    "company": "Resolv.Global",
    "location": "North America Only",
@@ -409,78 +390,80 @@
    "is_new": false
   },
   {
-   "title": "(Senior) IT Support Specialist (m/f/d)",
-   "company": "freenow",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/freenow/senior-it-support-specialist-london-445093",
-   "posted": "2026-12-16T06:55:20",
-   "employment": "",
+   "title": "IT Support Engineer",
+   "company": "Alta Ares",
+   "location": "Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/it-support-engineer-paris-133972",
+   "posted": "2026-12-17T03:40:17",
+   "employment": "Full Time",
    "source": "Arbeitnow",
-   "id": "51d9e23a0835",
+   "id": "18df81f445b2",
    "verdict": "May include your region",
    "rank": 2,
    "sponsors": false,
    "matched_on": "it support",
    "age_days": 0,
-   "posted_human": "16 Dec 2026",
+   "posted_human": "17 Dec 2026",
    "why": [
-    "apac"
+    "asia"
    ],
    "is_new": true
   },
   {
-   "title": "Senior Product Support Engineer",
-   "company": "Andurilindustries",
-   "location": "Sydney, Australia",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/senior-product-support-engineer-sydney-australia-206550",
-   "posted": "2026-12-16T06:55:23",
-   "employment": "",
+   "title": "Senior Systems Administrator",
+   "company": "Consensys",
+   "location": "EMEA, LATAM, Canada, USA",
+   "url": "https://jobicy.com/jobs/162679-senior-systems-administrator-2",
+   "posted": "2026-12-17T02:44:19+00:00",
+   "employment": "Full-Time",
+   "source": "Jobicy",
+   "id": "e3d5cf932c53",
+   "verdict": "May include your region",
+   "rank": 2,
+   "sponsors": false,
+   "matched_on": "systems administrator",
+   "age_days": 0,
+   "posted_human": "17 Dec 2026",
+   "why": [
+    "emea"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Technical Support Engineer / Technical Account Manager \u2013 Customer Success (m/w/d)",
+   "company": "ABALON Group",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/abalon-group/technical-support-engineer-technical-account-manager-customer-success-munich-480480",
+   "posted": "2026-12-16T18:30:53",
+   "employment": "Unbefristeter arbeitsvertrag, berufserfahren",
    "source": "Arbeitnow",
-   "id": "e7e56f673ea4",
+   "id": "5dfd37c7f563",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "technical support",
+   "age_days": 0,
+   "posted_human": "16 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "Support Engineer",
+   "company": "Kinsta",
+   "location": "Mexico",
+   "url": "https://jobicy.com/jobs/162667-support-engineer-3",
+   "posted": "2026-12-17T02:43:55+00:00",
+   "employment": "Full-Time",
+   "source": "Jobicy",
+   "id": "38100ff9ff59",
    "verdict": "Location unclear",
    "rank": 3,
    "sponsors": false,
    "matched_on": "support engineer",
    "age_days": 0,
-   "posted_human": "16 Dec 2026",
+   "posted_human": "17 Dec 2026",
    "why": [],
    "is_new": true
-  },
-  {
-   "title": "CENTRALE LYON - Post-doctorant en vision et apprentissage : D\u00e9tection automatique de d\u00e9fauts thermiques dans des prises de vues int\u00e9rieures de fa\u00e7ades pour l\u2019aide au diagnostic de qualit\u00e9 des b\u00e2timents",
-   "company": "CENTRALE LYON",
-   "location": "Ecully, Auvergne-Rh\u00f4ne-Alpes, France",
-   "url": "https://www.arbeitnow.fr/jobs/companies/centrale-lyon/centrale-lyon-post-doctorant-en-vision-et-apprentissage-detection-automatique-de-defauts-thermiques-dans-des-prises-de-vues-interieures-de-facades-52409",
-   "posted": "2026-12-16T09:31:19",
-   "employment": "Entry, fulltime fixed term",
-   "source": "Arbeitnow",
-   "id": "c6cff261dc6e",
-   "verdict": "Location unclear",
-   "rank": 3,
-   "sponsors": false,
-   "matched_on": "entra",
-   "age_days": 0,
-   "posted_human": "16 Dec 2026",
-   "why": [],
-   "is_new": true
-  },
-  {
-   "title": "Technical Support Engineer Contract",
-   "company": "CertifyOS",
-   "location": "Bengaluru",
-   "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
-   "posted": "2026-12-10T00:00:25+00:00",
-   "employment": "",
-   "source": "RemoteOK",
-   "id": "45c9cb2bfd0f",
-   "verdict": "Location unclear",
-   "rank": 3,
-   "sponsors": false,
-   "matched_on": "technical support",
-   "age_days": 6,
-   "posted_human": "10 Dec 2026",
-   "why": [],
-   "is_new": false
   },
   {
    "title": "Technical Support Specialist",
@@ -513,14 +496,14 @@
    "rank": 4,
    "sponsors": false,
    "matched_on": "technical support",
-   "age_days": 1,
+   "age_days": 2,
    "posted_human": "14 Dec 2026",
    "why": [
     "anywhere",
     "global",
     "us only"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "IT Operations & Security Manager",
@@ -578,27 +561,6 @@
    "age_days": null,
    "posted_human": "Date not stated",
    "why": [
-    "usa only"
-   ],
-   "is_new": false
-  },
-  {
-   "title": "Microsoft Business Applications Support Engineer",
-   "company": "TTEC Digital",
-   "location": "USA Only",
-   "url": "https://weworkremotely.com/remote-jobs/ttec-digital-microsoft-business-applications-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "posted": "Wed, 02 Dec 2026 20:20:22 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "52cb0d0ebeb0",
-   "verdict": "Likely restricted",
-   "rank": 4,
-   "sponsors": false,
-   "matched_on": "support engineer",
-   "age_days": null,
-   "posted_human": "Date not stated",
-   "why": [
-    "apac",
     "usa only"
    ],
    "is_new": false
