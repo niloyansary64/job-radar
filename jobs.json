@@ -1,32 +1,93 @@
 {
- "updated": "18 Dec 2026, 07:53 UTC",
- "total": 34,
- "new_count": 4,
+ "updated": "19 Dec 2026, 07:35 UTC",
+ "total": 36,
+ "new_count": 6,
  "source_log": [
-  "Remotive: 12 fetched",
-  "RemoteOK: 100 fetched",
+  "Remotive: 13 fetched",
+  "RemoteOK: 99 fetched",
   "Arbeitnow: 300 fetched",
   "Jobicy: 50 fetched",
   "Himalayas: 20 fetched",
-  "We Work Remotely: 352 fetched",
+  "We Work Remotely: 339 fetched",
   "ReliefWeb: unavailable (HTTPError)"
  ],
  "jobs": [
   {
-   "title": "Support engineer (UK)",
-   "company": "Writer",
-   "location": "London, UK",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/writer/support-engineer-uk-london-435004",
-   "posted": "2026-12-18T06:40:10",
-   "employment": "Full Time",
+   "title": "Senior Partner Manager - Channels (Central EMEA)",
+   "company": "Datadog",
+   "location": "Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-senior-partner-manager-channels-central-emea-424136",
+   "posted": "2026-12-19T03:55:15",
+   "employment": "",
    "source": "Arbeitnow",
-   "id": "586b32d6d7e1",
+   "id": "ed1cea287e72",
    "verdict": "Open to anywhere",
    "rank": 1,
    "sponsors": false,
-   "matched_on": "support engineer",
+   "matched_on": "entra",
+   "age_days": 0,
+   "posted_human": "19 Dec 2026",
+   "why": [
+    "global",
+    "emea"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Internal Control and Audit Officer",
+   "company": "Pennylane SAS",
+   "location": "All France (remote)",
+   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/internal-control-and-audit-officer-paris-41458",
+   "posted": "2026-12-18T21:40:14",
+   "employment": "Full Time",
+   "source": "Arbeitnow",
+   "id": "9e4a1297b331",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "it officer",
    "age_days": 0,
    "posted_human": "18 Dec 2026",
+   "why": [
+    "global"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Service Desk Engineer",
+   "company": "RFA",
+   "location": "Philippines",
+   "url": "https://jobicy.com/jobs/163152-service-desk-engineer",
+   "posted": "2026-12-19T02:49:57+00:00",
+   "employment": "Full-Time",
+   "source": "Jobicy",
+   "id": "d423ecb2250c",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "service desk",
+   "age_days": 0,
+   "posted_human": "19 Dec 2026",
+   "why": [
+    "global"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Senior Service Desk Engineer",
+   "company": "RFA",
+   "location": "Philippines",
+   "url": "https://jobicy.com/jobs/163150-senior-service-desk-engineer",
+   "posted": "2026-12-19T02:49:54+00:00",
+   "employment": "Full-Time",
+   "source": "Jobicy",
+   "id": "94edb7d5d67b",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "service desk",
+   "age_days": 0,
+   "posted_human": "19 Dec 2026",
    "why": [
     "global"
    ],
@@ -45,7 +106,7 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "service desk",
-   "age_days": 11,
+   "age_days": 12,
    "posted_human": "07 Dec 2026",
    "why": [
     "worldwide"
@@ -132,27 +193,6 @@
    "why": [
     "anywhere",
     "global"
-   ],
-   "is_new": false
-  },
-  {
-   "title": "Senior Support Engineer",
-   "company": "CircleCI",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/circleci-senior-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "posted": "Thu, 19 Nov 2026 06:01:49 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "8e8b6ce59a4b",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "support engineer",
-   "age_days": null,
-   "posted_human": "Date not stated",
-   "why": [
-    "anywhere",
-    "asia"
    ],
    "is_new": false
   },
@@ -367,26 +407,25 @@
    "is_new": false
   },
   {
-   "title": "Customer Support Engineer",
-   "company": "Vercel",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/vercel-customer-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "posted": "Thu, 19 Nov 2026 06:01:25 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "306e2d397e58",
-   "verdict": "Open to anywhere",
-   "rank": 1,
+   "title": "IT Support Network & Security Specialist",
+   "company": "Alta Ares",
+   "location": "Toulouse",
+   "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/it-support-network-security-specialist-blagnac-171368",
+   "posted": "2026-12-18T21:40:17",
+   "employment": "Full Time",
+   "source": "Arbeitnow",
+   "id": "a4f82ee2ed87",
+   "verdict": "May include your region",
+   "rank": 2,
    "sponsors": false,
-   "matched_on": "support engineer",
-   "age_days": null,
-   "posted_human": "Date not stated",
+   "matched_on": "it support",
+   "age_days": 0,
+   "posted_human": "18 Dec 2026",
    "why": [
-    "worldwide",
-    "anywhere",
-    "global"
+    "asia",
+    "apac"
    ],
-   "is_new": false
+   "is_new": true
   },
   {
    "title": "Principal Technical Support Engineer",
@@ -401,46 +440,28 @@
    "rank": 2,
    "sponsors": false,
    "matched_on": "technical support",
-   "age_days": 1,
+   "age_days": 2,
    "posted_human": "16 Dec 2026",
    "why": [
     "asia"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
-   "title": "IT System Administrator (m/w/d) Security",
-   "company": "hubside - Die Recruitingwerkstatt",
-   "location": "Munich",
-   "url": "https://www.arbeitnow.com/jobs/companies/hubside-die-recruitingwerkstatt/it-system-administrator-security-munich-395235",
-   "posted": "2026-12-17T17:01:14",
-   "employment": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "title": "Service Desk Technician",
+   "company": "Mollie",
+   "location": "Amsterdam",
+   "url": "https://www.arbeitnow.nl/jobs/companies/mollie/service-desk-technician-amsterdam-206447",
+   "posted": "2026-12-19T03:40:17",
+   "employment": "Full Time",
    "source": "Arbeitnow",
-   "id": "4ca9eb4dd0d3",
+   "id": "731a176cd581",
    "verdict": "Location unclear",
    "rank": 3,
    "sponsors": false,
-   "matched_on": "system administrator",
+   "matched_on": "service desk",
    "age_days": 0,
-   "posted_human": "17 Dec 2026",
-   "why": [],
-   "is_new": true
-  },
-  {
-   "title": "Technical Support Engineer (L1/Frontline Support), Europe",
-   "company": "Databento",
-   "location": "Switzerland",
-   "url": "https://www.arbeitnow.ch/jobs/companies/databento/technical-support-engineer-l1-frontline-support-europe-switzerland-316869",
-   "posted": "2026-12-18T00:45:29",
-   "employment": "",
-   "source": "Arbeitnow",
-   "id": "192120e56aec",
-   "verdict": "Location unclear",
-   "rank": 3,
-   "sponsors": false,
-   "matched_on": "technical support",
-   "age_days": 0,
-   "posted_human": "18 Dec 2026",
+   "posted_human": "19 Dec 2026",
    "why": [],
    "is_new": true
   },
@@ -463,6 +484,48 @@
    "is_new": false
   },
   {
+   "title": "Senior Teamcenter Application Support Engineer",
+   "company": "Unisys",
+   "location": "US Only",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-teamcenter-application-support-engineer-unisys-1139098",
+   "posted": "2026-12-17T10:40:07+00:00",
+   "employment": "",
+   "source": "RemoteOK",
+   "id": "e8b436ab3987",
+   "verdict": "Likely restricted",
+   "rank": 4,
+   "sponsors": false,
+   "matched_on": "support engineer",
+   "age_days": 1,
+   "posted_human": "17 Dec 2026",
+   "why": [
+    "us only"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Applications Support Analyst",
+   "company": "Thomson Reuters",
+   "location": "US Only",
+   "url": "https://remoteOK.com/remote-jobs/remote-applications-support-analyst-thomson-reuters-1139096",
+   "posted": "2026-12-17T10:00:07+00:00",
+   "employment": "",
+   "source": "RemoteOK",
+   "id": "64d95bc9a75a",
+   "verdict": "Likely restricted",
+   "rank": 4,
+   "sponsors": false,
+   "matched_on": "support analyst",
+   "age_days": 1,
+   "posted_human": "17 Dec 2026",
+   "why": [
+    "anywhere",
+    "global",
+    "work from anywhere"
+   ],
+   "is_new": true
+  },
+  {
    "title": "Technical Support Manager - Clinical Research Sites",
    "company": "Veeva Systems",
    "location": "US Only",
@@ -475,7 +538,7 @@
    "rank": 4,
    "sponsors": false,
    "matched_on": "technical support",
-   "age_days": 3,
+   "age_days": 4,
    "posted_human": "14 Dec 2026",
    "why": [
     "anywhere",
@@ -505,22 +568,21 @@
    "is_new": false
   },
   {
-   "title": "Senior IT Support Engineer",
-   "company": "Canary Technologies",
+   "title": "Customer Support Specialist",
+   "company": "Pinpoint",
    "location": "USA Only",
-   "url": "https://weworkremotely.com/remote-jobs/canary-technologies-senior-it-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "posted": "Thu, 17 Dec 2026 18:40:09 +0000",
+   "url": "https://weworkremotely.com/remote-jobs/pinpoint-customer-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "posted": "Fri, 18 Dec 2026 14:40:10 +0000",
    "employment": "",
    "source": "We Work Remotely",
-   "id": "15caebfb1522",
+   "id": "67d983300756",
    "verdict": "Likely restricted",
    "rank": 4,
    "sponsors": false,
-   "matched_on": "it support",
+   "matched_on": "support specialist",
    "age_days": null,
    "posted_human": "Date not stated",
    "why": [
-    "global",
     "usa only"
    ],
    "is_new": true
@@ -538,26 +600,6 @@
    "rank": 4,
    "sponsors": false,
    "matched_on": "help desk",
-   "age_days": null,
-   "posted_human": "Date not stated",
-   "why": [
-    "usa only"
-   ],
-   "is_new": false
-  },
-  {
-   "title": "Driver Support Specialist",
-   "company": "Spotter",
-   "location": "USA Only",
-   "url": "https://weworkremotely.com/remote-jobs/spotter-driver-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "posted": "Thu, 10 Dec 2026 00:20:17 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "669edc25a05a",
-   "verdict": "Likely restricted",
-   "rank": 4,
-   "sponsors": false,
-   "matched_on": "support specialist",
    "age_days": null,
    "posted_human": "Date not stated",
    "why": [
