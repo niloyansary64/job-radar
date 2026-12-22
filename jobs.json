@@ -1,32 +1,32 @@
 {
- "updated": "21 Dec 2026, 08:34 UTC",
- "total": 30,
+ "updated": "22 Dec 2026, 08:36 UTC",
+ "total": 24,
  "new_count": 3,
  "source_log": [
-  "Remotive: 14 fetched",
+  "Remotive: 13 fetched",
   "RemoteOK: 99 fetched",
   "Arbeitnow: 300 fetched",
   "Jobicy: 50 fetched",
   "Himalayas: 20 fetched",
-  "We Work Remotely: 317 fetched",
+  "We Work Remotely: 314 fetched",
   "ReliefWeb: unavailable (HTTPError)"
  ],
  "jobs": [
   {
-   "title": "Enterprise Sales Engineer - Central",
-   "company": "Chainguard",
-   "location": "United States",
-   "url": "https://himalayas.app/companies/chainguard/jobs/enterprise-sales-engineer-central-9560484871?utm_source=api",
-   "posted": "2026-12-21T07:04:51",
+   "title": "Graduate Market Data Support Engineer",
+   "company": "Options Technology",
+   "location": "Cambridge",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/options-technology/graduate-market-data-support-engineer-england-32235",
+   "posted": "2026-12-22T06:40:14",
    "employment": "Full Time",
-   "source": "Himalayas",
-   "id": "32804e32b521",
+   "source": "Arbeitnow",
+   "id": "f06aee151585",
    "verdict": "Open to anywhere",
    "rank": 1,
    "sponsors": false,
-   "matched_on": "entra",
+   "matched_on": "support engineer",
    "age_days": 0,
-   "posted_human": "21 Dec 2026",
+   "posted_human": "22 Dec 2026",
    "why": [
     "global"
    ],
@@ -45,7 +45,7 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "service desk",
-   "age_days": 14,
+   "age_days": 15,
    "posted_human": "07 Dec 2026",
    "why": [
     "worldwide"
@@ -264,27 +264,6 @@
    "is_new": false
   },
   {
-   "title": "Service Desk Analyst, I",
-   "company": "Netrix Global",
-   "location": "Asia Only",
-   "url": "https://weworkremotely.com/remote-jobs/netrix-global-service-desk-analyst-i?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "posted": "Thu, 03 Dec 2026 20:20:03 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "91c1c03610d4",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "service desk",
-   "age_days": null,
-   "posted_human": "Date not stated",
-   "why": [
-    "global",
-    "asia"
-   ],
-   "is_new": false
-  },
-  {
    "title": "Manager, Support Engineering",
    "company": "Tailscale",
    "location": "Anywhere in the World",
@@ -326,78 +305,38 @@
    "is_new": false
   },
   {
-   "title": "Remote Customer Support Specialist",
-   "company": "Resolv.Global",
-   "location": "North America Only",
-   "url": "https://weworkremotely.com/remote-jobs/resolv-global-remote-customer-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "posted": "Sat, 21 Nov 2026 17:00:09 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "0c74490d75b7",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "support specialist",
-   "age_days": null,
-   "posted_human": "Date not stated",
-   "why": [
-    "global"
-   ],
-   "is_new": false
-  },
-  {
-   "title": "Principal Technical Support Engineer",
-   "company": "Red Hat",
-   "location": "Asia",
-   "url": "https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062",
-   "posted": "2026-12-16T14:40:08+00:00",
-   "employment": "",
-   "source": "RemoteOK",
-   "id": "486395be1912",
-   "verdict": "May include your region",
-   "rank": 2,
-   "sponsors": false,
-   "matched_on": "technical support",
-   "age_days": 4,
-   "posted_human": "16 Dec 2026",
-   "why": [
-    "asia"
-   ],
-   "is_new": false
-  },
-  {
-   "title": "CENTRALE LYON - Ing\u00e9nieur informatique / EDA \u2013 Qualification d\u2019outils, mod\u00e8les et IP",
-   "company": "CENTRALE LYON",
-   "location": "Ecully, Auvergne-Rh\u00f4ne-Alpes, France",
-   "url": "https://www.arbeitnow.fr/jobs/companies/centrale-lyon/centrale-lyon-ingenieur-informatique-eda-qualification-doutils-modeles-et-ip-ecully-427912",
-   "posted": "2026-12-21T00:31:42",
-   "employment": "Entry, fulltime fixed term",
+   "title": "IT Administrator",
+   "company": "Stream",
+   "location": "Amsterdam office",
+   "url": "https://www.arbeitnow.nl/jobs/companies/stream/it-administrator-amsterdam-95439",
+   "posted": "2026-12-21T09:40:20",
+   "employment": "Part Time",
    "source": "Arbeitnow",
-   "id": "36d75ebffbb6",
+   "id": "db4206be3dde",
    "verdict": "Location unclear",
    "rank": 3,
    "sponsors": false,
-   "matched_on": "entra",
+   "matched_on": "it administrator",
    "age_days": 0,
    "posted_human": "21 Dec 2026",
    "why": [],
    "is_new": true
   },
   {
-   "title": "CENTRALE LYON - Post-Doctoral Position Ferroelectric-Based Ternary Computing: From Circuit Design to System-Level Integration Scientific Context",
-   "company": "CENTRALE LYON",
-   "location": "Ecully, Auvergne-Rh\u00f4ne-Alpes, France",
-   "url": "https://www.arbeitnow.fr/jobs/companies/centrale-lyon/centrale-lyon-post-doctoral-position-ferroelectric-based-ternary-computing-from-circuit-design-to-system-level-integration-scientific-context-ecull-55698",
-   "posted": "2026-12-21T00:31:42",
-   "employment": "Entry, fulltime fixed term",
-   "source": "Arbeitnow",
-   "id": "7bfaf1ff8982",
+   "title": "Head of Sales, Central Argentina",
+   "company": "Halter",
+   "location": "Argentina",
+   "url": "https://jobicy.com/jobs/163695-head-of-sales-central-argentina",
+   "posted": "2026-12-22T02:39:25+00:00",
+   "employment": "Full-Time",
+   "source": "Jobicy",
+   "id": "ef3b9f65cc60",
    "verdict": "Location unclear",
    "rank": 3,
    "sponsors": false,
    "matched_on": "entra",
    "age_days": 0,
-   "posted_human": "21 Dec 2026",
+   "posted_human": "22 Dec 2026",
    "why": [],
    "is_new": true
   },
@@ -420,67 +359,25 @@
    "is_new": false
   },
   {
-   "title": "Senior Teamcenter Application Support Engineer",
-   "company": "Unisys",
-   "location": "US Only",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-teamcenter-application-support-engineer-unisys-1139098",
-   "posted": "2026-12-17T10:40:07+00:00",
+   "title": "Contract Support Analyst",
+   "company": "Ping Identity",
+   "location": "UK Only",
+   "url": "https://weworkremotely.com/remote-jobs/ping-identity-contract-support-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "posted": "Tue, 22 Dec 2026 07:00:09 +0000",
    "employment": "",
-   "source": "RemoteOK",
-   "id": "e8b436ab3987",
-   "verdict": "Likely restricted",
-   "rank": 4,
-   "sponsors": false,
-   "matched_on": "support engineer",
-   "age_days": 3,
-   "posted_human": "17 Dec 2026",
-   "why": [
-    "us only"
-   ],
-   "is_new": false
-  },
-  {
-   "title": "Applications Support Analyst",
-   "company": "Thomson Reuters",
-   "location": "US Only",
-   "url": "https://remoteOK.com/remote-jobs/remote-applications-support-analyst-thomson-reuters-1139096",
-   "posted": "2026-12-17T10:00:07+00:00",
-   "employment": "",
-   "source": "RemoteOK",
-   "id": "64d95bc9a75a",
+   "source": "We Work Remotely",
+   "id": "6349ded49bc7",
    "verdict": "Likely restricted",
    "rank": 4,
    "sponsors": false,
    "matched_on": "support analyst",
-   "age_days": 3,
-   "posted_human": "17 Dec 2026",
-   "why": [
-    "anywhere",
-    "global",
-    "work from anywhere"
-   ],
-   "is_new": false
-  },
-  {
-   "title": "IT Support Specialist II",
-   "company": "The Nielsen Company",
-   "location": "USA Only",
-   "url": "https://weworkremotely.com/remote-jobs/the-nielsen-company-it-support-specialist-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "posted": "Sat, 19 Dec 2026 14:20:07 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "d6fefd764a05",
-   "verdict": "Likely restricted",
-   "rank": 4,
-   "sponsors": false,
-   "matched_on": "it support",
    "age_days": null,
    "posted_human": "Date not stated",
    "why": [
-    "global",
-    "usa only"
+    "worldwide",
+    "uk only"
    ],
-   "is_new": false
+   "is_new": true
   },
   {
    "title": "IT Operations & Security Manager",
@@ -578,28 +475,6 @@
    "age_days": null,
    "posted_human": "Date not stated",
    "why": [
-    "usa only"
-   ],
-   "is_new": false
-  },
-  {
-   "title": "Technical Project Manager \u2013 Technical Support, Eastern Time Zone (USA Remote)",
-   "company": "Turnitin, LLC",
-   "location": "USA Only",
-   "url": "https://weworkremotely.com/remote-jobs/turnitin-llc-technical-project-manager-technical-support-eastern-time-zone-usa-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "posted": "Tue, 01 Dec 2026 21:00:48 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "32b388344450",
-   "verdict": "Likely restricted",
-   "rank": 4,
-   "sponsors": false,
-   "matched_on": "technical support",
-   "age_days": null,
-   "posted_human": "Date not stated",
-   "why": [
-    "global",
-    "india",
     "usa only"
    ],
    "is_new": false
