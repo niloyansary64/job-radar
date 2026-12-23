@@ -1,32 +1,134 @@
 {
- "updated": "22 Dec 2026, 08:36 UTC",
- "total": 24,
- "new_count": 3,
+ "updated": "23 Dec 2026, 08:30 UTC",
+ "total": 29,
+ "new_count": 9,
  "source_log": [
   "Remotive: 13 fetched",
-  "RemoteOK: 99 fetched",
+  "RemoteOK: 100 fetched",
   "Arbeitnow: 300 fetched",
   "Jobicy: 50 fetched",
   "Himalayas: 20 fetched",
-  "We Work Remotely: 314 fetched",
+  "We Work Remotely: 307 fetched",
   "ReliefWeb: unavailable (HTTPError)"
  ],
  "jobs": [
   {
-   "title": "Graduate Market Data Support Engineer",
-   "company": "Options Technology",
-   "location": "Cambridge",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/options-technology/graduate-market-data-support-engineer-england-32235",
-   "posted": "2026-12-22T06:40:14",
+   "title": "Technical Support Engineer (APAC)",
+   "company": "Lovable",
+   "location": "Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/lovable/remote-technical-support-engineer-apac-79152",
+   "posted": "2026-12-23T00:40:13",
    "employment": "Full Time",
    "source": "Arbeitnow",
-   "id": "f06aee151585",
+   "id": "f1cd4bd69e8a",
    "verdict": "Open to anywhere",
    "rank": 1,
    "sponsors": false,
-   "matched_on": "support engineer",
+   "matched_on": "technical support",
+   "age_days": 0,
+   "posted_human": "23 Dec 2026",
+   "why": [
+    "global",
+    "apac"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "(Senior) IT Support Specialist",
+   "company": "Lyft",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/lyft/senior-it-support-specialist-london-398307",
+   "posted": "2026-12-23T06:55:16",
+   "employment": "",
+   "source": "Arbeitnow",
+   "id": "dd429f301818",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "it support",
+   "age_days": 0,
+   "posted_human": "23 Dec 2026",
+   "why": [
+    "global",
+    "apac"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Lab IT and Equipment Support Specialist",
+   "company": "Nsc Global",
+   "location": "CH-Kaisergaust",
+   "url": "https://www.arbeitnow.ch/jobs/companies/nsc-global/lab-it-and-equipment-support-specialist-kaisergaust-73128",
+   "posted": "2026-12-22T15:40:21",
+   "employment": "Full Time",
+   "source": "Arbeitnow",
+   "id": "1ff7f93e2ab3",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "support specialist",
    "age_days": 0,
    "posted_human": "22 Dec 2026",
+   "why": [
+    "global"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "IT Support Engineer",
+   "company": "Nsc Global",
+   "location": "CH-Basel",
+   "url": "https://www.arbeitnow.ch/jobs/companies/nsc-global/it-support-engineer-basel-389628",
+   "posted": "2026-12-22T15:40:21",
+   "employment": "Full Time",
+   "source": "Arbeitnow",
+   "id": "2586b4d794cb",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "it support",
+   "age_days": 0,
+   "posted_human": "22 Dec 2026",
+   "why": [
+    "global"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Senior Enterprise IT Support",
+   "company": "Datadog",
+   "location": "Amsterdam",
+   "url": "https://www.arbeitnow.nl/jobs/companies/datadog/senior-enterprise-it-support-amsterdam-367357",
+   "posted": "2026-12-22T21:55:18",
+   "employment": "",
+   "source": "Arbeitnow",
+   "id": "75c90e2ac3d1",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "it support",
+   "age_days": 0,
+   "posted_human": "22 Dec 2026",
+   "why": [
+    "global"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Technical Support Analyst (Tier 1)",
+   "company": "Inspectorio",
+   "location": "Philippines",
+   "url": "https://himalayas.app/companies/inspectorio/jobs/technical-support-analyst-tier-1?utm_source=api",
+   "posted": "2026-12-23T08:06:37",
+   "employment": "Full Time",
+   "source": "Himalayas",
+   "id": "c05806bdc3cd",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "technical support",
+   "age_days": 0,
+   "posted_human": "23 Dec 2026",
    "why": [
     "global"
    ],
@@ -45,7 +147,7 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "service desk",
-   "age_days": 15,
+   "age_days": 16,
    "posted_human": "07 Dec 2026",
    "why": [
     "worldwide"
@@ -111,27 +213,6 @@
     "anywhere",
     "global",
     "emea"
-   ],
-   "is_new": false
-  },
-  {
-   "title": "Bilingual Systems Support Engineer, Spanish (Wednesday - Sunday)",
-   "company": "Keeper Security",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/keeper-security-bilingual-systems-support-engineer-spanish-wednesday-sunday?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "posted": "Sun, 22 Nov 2026 18:31:39 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "8a160b1e1a1e",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "support engineer",
-   "age_days": null,
-   "posted_human": "Date not stated",
-   "why": [
-    "anywhere",
-    "global"
    ],
    "is_new": false
   },
@@ -305,38 +386,58 @@
    "is_new": false
   },
   {
-   "title": "IT Administrator",
-   "company": "Stream",
-   "location": "Amsterdam office",
-   "url": "https://www.arbeitnow.nl/jobs/companies/stream/it-administrator-amsterdam-95439",
-   "posted": "2026-12-21T09:40:20",
-   "employment": "Part Time",
+   "title": "Head of Legal Engineering, Central Europe",
+   "company": "Harvey",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/harvey/head-of-legal-engineering-central-europe-munich-365416",
+   "posted": "2026-12-22T18:40:12",
+   "employment": "Full Time",
    "source": "Arbeitnow",
-   "id": "db4206be3dde",
-   "verdict": "Location unclear",
-   "rank": 3,
-   "sponsors": false,
-   "matched_on": "it administrator",
-   "age_days": 0,
-   "posted_human": "21 Dec 2026",
-   "why": [],
-   "is_new": true
-  },
-  {
-   "title": "Head of Sales, Central Argentina",
-   "company": "Halter",
-   "location": "Argentina",
-   "url": "https://jobicy.com/jobs/163695-head-of-sales-central-argentina",
-   "posted": "2026-12-22T02:39:25+00:00",
-   "employment": "Full-Time",
-   "source": "Jobicy",
-   "id": "ef3b9f65cc60",
-   "verdict": "Location unclear",
-   "rank": 3,
+   "id": "24341ad9c391",
+   "verdict": "May include your region",
+   "rank": 2,
    "sponsors": false,
    "matched_on": "entra",
    "age_days": 0,
    "posted_human": "22 Dec 2026",
+   "why": [
+    "emea"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "System Engineer Operations mit Schwerpunkt Microsoft 365 (m/w/d) 80\u2013100%",
+   "company": "two.jobs",
+   "location": "Langnau im Emmental",
+   "url": "https://www.arbeitnow.ch/jobs/companies/twojobs/system-engineer-operations-mit-schwerpunkt-microsoft-365-80-100-langnau-im-emmental-381515",
+   "posted": "2026-12-22T12:30:53",
+   "employment": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "source": "Arbeitnow",
+   "id": "d5556d1f9ded",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "microsoft 365",
+   "age_days": 0,
+   "posted_human": "22 Dec 2026",
+   "why": [],
+   "is_new": true
+  },
+  {
+   "title": "L3 Technical Support Engineer - Enterprise Networking & AV Solution",
+   "company": "NETGEAR",
+   "location": "Canada",
+   "url": "https://jobicy.com/jobs/170737-l3-technical-support-engineer-enterprise-networking-av-solution",
+   "posted": "2026-12-23T03:08:06+00:00",
+   "employment": "Full-Time",
+   "source": "Jobicy",
+   "id": "2c47976b1e0d",
+   "verdict": "Location unclear",
+   "rank": 3,
+   "sponsors": false,
+   "matched_on": "technical support",
+   "age_days": 0,
+   "posted_human": "23 Dec 2026",
    "why": [],
    "is_new": true
   },
@@ -377,7 +478,7 @@
     "worldwide",
     "uk only"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "IT Operations & Security Manager",
@@ -398,6 +499,27 @@
     "canada only"
    ],
    "is_new": false
+  },
+  {
+   "title": "Technical Support Engineer - Windows OS (Remote, GBR)",
+   "company": "CrowdStrike",
+   "location": "UK Only",
+   "url": "https://weworkremotely.com/remote-jobs/crowdstrike-technical-support-engineer-windows-os-remote-gbr?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "posted": "Tue, 22 Dec 2026 14:20:09 +0000",
+   "employment": "",
+   "source": "We Work Remotely",
+   "id": "0fd2c36f76b8",
+   "verdict": "Likely restricted",
+   "rank": 4,
+   "sponsors": false,
+   "matched_on": "technical support",
+   "age_days": null,
+   "posted_human": "Date not stated",
+   "why": [
+    "global",
+    "uk only"
+   ],
+   "is_new": true
   },
   {
    "title": "Customer Support Specialist",
@@ -448,26 +570,6 @@
    "employment": "",
    "source": "We Work Remotely",
    "id": "36902392c812",
-   "verdict": "Likely restricted",
-   "rank": 4,
-   "sponsors": false,
-   "matched_on": "support specialist",
-   "age_days": null,
-   "posted_human": "Date not stated",
-   "why": [
-    "usa only"
-   ],
-   "is_new": false
-  },
-  {
-   "title": "DMC-ODS System Support Specialist",
-   "company": "California Mental Health Services Authority",
-   "location": "USA Only",
-   "url": "https://weworkremotely.com/remote-jobs/california-mental-health-services-authority-dmc-ods-system-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "posted": "Wed, 02 Dec 2026 10:40:18 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "ad2adc6bd617",
    "verdict": "Likely restricted",
    "rank": 4,
    "sponsors": false,
