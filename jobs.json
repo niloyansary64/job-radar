@@ -1,5 +1,5 @@
 {
- "updated": "25 Dec 2026, 08:44 UTC",
+ "updated": "26 Dec 2026, 08:21 UTC",
  "total": 23,
  "new_count": 4,
  "source_log": [
@@ -8,10 +8,30 @@
   "Arbeitnow: 300 fetched",
   "Jobicy: 50 fetched",
   "Himalayas: 20 fetched",
-  "We Work Remotely: 298 fetched",
+  "We Work Remotely: 291 fetched",
   "ReliefWeb: unavailable (HTTPError)"
  ],
  "jobs": [
+  {
+   "title": "Data Center IT Technician",
+   "company": "Nebius",
+   "location": "B\u00e9thune, Pas-de-Calais",
+   "url": "https://www.arbeitnow.fr/jobs/companies/nebius/data-center-it-technician-bethune-pas-de-calais-72397",
+   "posted": "2026-12-25T15:55:34",
+   "employment": "",
+   "source": "Arbeitnow",
+   "id": "10df1d21c1fb",
+   "verdict": "Open to anywhere",
+   "rank": 1,
+   "sponsors": false,
+   "matched_on": "it technician",
+   "age_days": 0,
+   "posted_human": "25 Dec 2026",
+   "why": [
+    "global"
+   ],
+   "is_new": true
+  },
   {
    "title": "Tier III Service Desk Engineer",
    "company": "Unio Digital",
@@ -25,7 +45,7 @@
    "rank": 1,
    "sponsors": false,
    "matched_on": "service desk",
-   "age_days": 18,
+   "age_days": 19,
    "posted_human": "07 Dec 2026",
    "why": [
     "worldwide"
@@ -69,28 +89,6 @@
    "posted_human": "Date not stated",
    "why": [
     "anywhere"
-   ],
-   "is_new": false
-  },
-  {
-   "title": "Senior Systems Administrator",
-   "company": "MetaMask",
-   "location": "Anywhere in the World",
-   "url": "https://weworkremotely.com/remote-jobs/metamask-senior-systems-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-   "posted": "Wed, 25 Nov 2026 18:32:00 +0000",
-   "employment": "",
-   "source": "We Work Remotely",
-   "id": "a2aa8ad26105",
-   "verdict": "Open to anywhere",
-   "rank": 1,
-   "sponsors": false,
-   "matched_on": "systems administrator",
-   "age_days": null,
-   "posted_human": "Date not stated",
-   "why": [
-    "anywhere",
-    "global",
-    "emea"
    ],
    "is_new": false
   },
@@ -242,56 +240,58 @@
    "is_new": false
   },
   {
-   "title": "Support Engineer - EMEA - FTC",
-   "company": "Kinsta",
-   "location": "Czechia",
-   "url": "https://jobicy.com/jobs/171364-support-engineer-emea-ftc",
-   "posted": "2026-12-25T03:12:48+00:00",
-   "employment": "Contract",
-   "source": "Jobicy",
-   "id": "19dac4c6f792",
+   "title": "GTM Systems Administrator, EMEA",
+   "company": "Harvey",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/harvey/gtm-systems-administrator-emea-london-427710",
+   "posted": "2026-12-26T06:40:14",
+   "employment": "Full Time",
+   "source": "Arbeitnow",
+   "id": "d746a3d7a3cd",
    "verdict": "May include your region",
    "rank": 2,
    "sponsors": false,
-   "matched_on": "support engineer",
+   "matched_on": "systems administrator",
    "age_days": 0,
-   "posted_human": "25 Dec 2026",
+   "posted_human": "26 Dec 2026",
    "why": [
     "emea"
    ],
    "is_new": true
   },
   {
-   "title": "IT Operations",
-   "company": "Prior Labs",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/prior-labs/it-operations-berlin-35910",
-   "posted": "2026-12-24T18:40:10",
-   "employment": "Full Time",
-   "source": "Arbeitnow",
-   "id": "6d2538ffd057",
-   "verdict": "Location unclear",
-   "rank": 3,
+   "title": "Senior Technical Support Engineer, EMEA",
+   "company": "Horizon3.ai",
+   "location": "UK",
+   "url": "https://jobicy.com/jobs/171699-senior-technical-support-engineer-emea-2",
+   "posted": "2026-12-26T02:21:23+00:00",
+   "employment": "Full-Time",
+   "source": "Jobicy",
+   "id": "29d2d667f35d",
+   "verdict": "May include your region",
+   "rank": 2,
    "sponsors": false,
-   "matched_on": "it operations",
+   "matched_on": "technical support",
    "age_days": 0,
-   "posted_human": "24 Dec 2026",
-   "why": [],
+   "posted_human": "26 Dec 2026",
+   "why": [
+    "emea"
+   ],
    "is_new": true
   },
   {
-   "title": "System & Network Administrator | Systeembeheerder",
-   "company": "Priva",
-   "location": "De Lier, Zuid-Holland, Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/priva/system-network-administrator-systeembeheerder-de-lier-362030",
-   "posted": "2026-12-25T00:31:36",
-   "employment": "Mid, fulltime fixed term",
+   "title": "IT Support Administrator W/M",
+   "company": "Pennylane SAS",
+   "location": "Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/it-support-administrator-w-m-paris-472164",
+   "posted": "2026-12-25T21:40:12",
+   "employment": "Full Time",
    "source": "Arbeitnow",
-   "id": "a525708755a6",
+   "id": "7ffd9ddf1b40",
    "verdict": "Location unclear",
    "rank": 3,
    "sponsors": false,
-   "matched_on": "network administrator",
+   "matched_on": "it support",
    "age_days": 0,
    "posted_human": "25 Dec 2026",
    "why": [],
@@ -310,10 +310,10 @@
    "rank": 3,
    "sponsors": false,
    "matched_on": "support specialist",
-   "age_days": 1,
+   "age_days": 2,
    "posted_human": "23 Dec 2026",
    "why": [],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Technical Support Specialist",
@@ -346,13 +346,13 @@
    "rank": 4,
    "sponsors": false,
    "matched_on": "systems administrator",
-   "age_days": 1,
+   "age_days": 2,
    "posted_human": "23 Dec 2026",
    "why": [
     "apac",
     "us only"
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "title": "Contract Support Analyst",
